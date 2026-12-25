@@ -1,0 +1,1127 @@
+{
+  "generated_at": "2026-12-25T13:05:47-08:00",
+  "source": "Garmin Connect — Activities (type: Boating), 2026 season, GPX exported via activity page > More > Export to GPX",
+  "account_activity_list": "https://connect.garmin.com/app/activities",
+  "reference_point": {
+    "name": "Moss Landing",
+    "lat": 36.803103,
+    "lon": -121.78515
+  },
+  "low_speed_spot_method": {
+    "speed_window_sec": 30.0,
+    "speed_threshold_kt": 2.5,
+    "bridge_gap_sec": 45.0,
+    "min_episode_sec": 600.0,
+    "cluster_radius_nm": 0.2
+  },
+  "activity_count": 11,
+  "total_low_speed_min": 1620.2,
+  "season_spot_clusters": [
+    {
+      "lat": 36.66251,
+      "lon": -122.00407,
+      "low_speed_min_total": 540.4,
+      "visit_count": 3,
+      "dates": [
+        "2026-09-12",
+        "2026-10-03",
+        "2026-10-31"
+      ],
+      "activity_ids": [
+        24338375095,
+        24594693383,
+        24921463478
+      ],
+      "distance_from_moss_landing_nm": 13.5,
+      "bearing_from_moss_landing_deg_true": 231.0,
+      "cluster_radius_nm": 0.28
+    },
+    {
+      "lat": 36.94009,
+      "lon": -122.00316,
+      "low_speed_min_total": 162.5,
+      "visit_count": 3,
+      "dates": [
+        "2026-05-02",
+        "2026-08-22",
+        "2026-08-29"
+      ],
+      "activity_ids": [
+        22742147059,
+        24077421751,
+        24160848884
+      ],
+      "distance_from_moss_landing_nm": 13.3,
+      "bearing_from_moss_landing_deg_true": 308.0,
+      "cluster_radius_nm": 0.24
+    },
+    {
+      "lat": 37.41593,
+      "lon": -122.46462,
+      "low_speed_min_total": 146.8,
+      "visit_count": 1,
+      "dates": [
+        "2026-10-17"
+      ],
+      "activity_ids": [
+        24760317444
+      ],
+      "distance_from_moss_landing_nm": 49.1,
+      "bearing_from_moss_landing_deg_true": 319.0,
+      "cluster_radius_nm": 0.25
+    },
+    {
+      "lat": 36.92756,
+      "lon": -122.02439,
+      "low_speed_min_total": 104.0,
+      "visit_count": 2,
+      "dates": [
+        "2026-05-02",
+        "2026-08-22"
+      ],
+      "activity_ids": [
+        22742147059,
+        24077421751
+      ],
+      "distance_from_moss_landing_nm": 13.7,
+      "bearing_from_moss_landing_deg_true": 303.0,
+      "cluster_radius_nm": 0.14
+    },
+    {
+      "lat": 36.93742,
+      "lon": -122.01041,
+      "low_speed_min_total": 98.0,
+      "visit_count": 2,
+      "dates": [
+        "2026-08-22",
+        "2026-08-29"
+      ],
+      "activity_ids": [
+        24077421751,
+        24160848884
+      ],
+      "distance_from_moss_landing_nm": 13.5,
+      "bearing_from_moss_landing_deg_true": 307.0,
+      "cluster_radius_nm": 0.24
+    },
+    {
+      "lat": 36.9644,
+      "lon": -122.0009,
+      "low_speed_min_total": 94.9,
+      "visit_count": 2,
+      "dates": [
+        "2026-05-02",
+        "2026-08-22"
+      ],
+      "activity_ids": [
+        22742147059,
+        24077421751
+      ],
+      "distance_from_moss_landing_nm": 14.2,
+      "bearing_from_moss_landing_deg_true": 313.0,
+      "cluster_radius_nm": 0.01
+    },
+    {
+      "lat": 36.81224,
+      "lon": -122.08795,
+      "low_speed_min_total": 75.5,
+      "visit_count": 1,
+      "dates": [
+        "2026-04-18"
+      ],
+      "activity_ids": [
+        22574496333
+      ],
+      "distance_from_moss_landing_nm": 14.6,
+      "bearing_from_moss_landing_deg_true": 272.0,
+      "cluster_radius_nm": 0.0
+    },
+    {
+      "lat": 36.9263,
+      "lon": -122.01452,
+      "low_speed_min_total": 52.9,
+      "visit_count": 1,
+      "dates": [
+        "2026-05-02"
+      ],
+      "activity_ids": [
+        22742147059
+      ],
+      "distance_from_moss_landing_nm": 13.3,
+      "bearing_from_moss_landing_deg_true": 304.0,
+      "cluster_radius_nm": 0.0
+    },
+    {
+      "lat": 36.86386,
+      "lon": -122.15182,
+      "low_speed_min_total": 47.0,
+      "visit_count": 1,
+      "dates": [
+        "2026-04-18"
+      ],
+      "activity_ids": [
+        22574496333
+      ],
+      "distance_from_moss_landing_nm": 18.0,
+      "bearing_from_moss_landing_deg_true": 282.0,
+      "cluster_radius_nm": 0.0
+    },
+    {
+      "lat": 36.77386,
+      "lon": -121.83659,
+      "low_speed_min_total": 44.2,
+      "visit_count": 1,
+      "dates": [
+        "2026-10-03"
+      ],
+      "activity_ids": [
+        24594693383
+      ],
+      "distance_from_moss_landing_nm": 3.0,
+      "bearing_from_moss_landing_deg_true": 235.0,
+      "cluster_radius_nm": 0.0
+    },
+    {
+      "lat": 36.79039,
+      "lon": -121.82096,
+      "low_speed_min_total": 38.1,
+      "visit_count": 1,
+      "dates": [
+        "2026-09-28"
+      ],
+      "activity_ids": [
+        24530661509
+      ],
+      "distance_from_moss_landing_nm": 1.9,
+      "bearing_from_moss_landing_deg_true": 246.0,
+      "cluster_radius_nm": 0.17
+    },
+    {
+      "lat": 36.60914,
+      "lon": -121.89428,
+      "low_speed_min_total": 32.0,
+      "visit_count": 1,
+      "dates": [
+        "2026-09-12"
+      ],
+      "activity_ids": [
+        24338375095
+      ],
+      "distance_from_moss_landing_nm": 12.8,
+      "bearing_from_moss_landing_deg_true": 204.0,
+      "cluster_radius_nm": 0.0
+    },
+    {
+      "lat": 36.6288,
+      "lon": -121.97348,
+      "low_speed_min_total": 30.6,
+      "visit_count": 1,
+      "dates": [
+        "2026-09-12"
+      ],
+      "activity_ids": [
+        24338375095
+      ],
+      "distance_from_moss_landing_nm": 13.8,
+      "bearing_from_moss_landing_deg_true": 221.0,
+      "cluster_radius_nm": 0.0
+    },
+    {
+      "lat": 36.64206,
+      "lon": -121.91302,
+      "low_speed_min_total": 27.9,
+      "visit_count": 1,
+      "dates": [
+        "2026-02-12"
+      ],
+      "activity_ids": [
+        21849795844
+      ],
+      "distance_from_moss_landing_nm": 11.5,
+      "bearing_from_moss_landing_deg_true": 213.0,
+      "cluster_radius_nm": 0.0
+    },
+    {
+      "lat": 36.79727,
+      "lon": -121.81322,
+      "low_speed_min_total": 23.2,
+      "visit_count": 1,
+      "dates": [
+        "2026-09-28"
+      ],
+      "activity_ids": [
+        24530661509
+      ],
+      "distance_from_moss_landing_nm": 1.4,
+      "bearing_from_moss_landing_deg_true": 255.0,
+      "cluster_radius_nm": 0.0
+    },
+    {
+      "lat": 36.94297,
+      "lon": -121.99159,
+      "low_speed_min_total": 18.7,
+      "visit_count": 1,
+      "dates": [
+        "2026-08-29"
+      ],
+      "activity_ids": [
+        24160848884
+      ],
+      "distance_from_moss_landing_nm": 13.0,
+      "bearing_from_moss_landing_deg_true": 310.0,
+      "cluster_radius_nm": 0.0
+    },
+    {
+      "lat": 36.95241,
+      "lon": -121.96387,
+      "low_speed_min_total": 16.7,
+      "visit_count": 1,
+      "dates": [
+        "2026-08-29"
+      ],
+      "activity_ids": [
+        24160848884
+      ],
+      "distance_from_moss_landing_nm": 12.4,
+      "bearing_from_moss_landing_deg_true": 316.0,
+      "cluster_radius_nm": 0.0
+    },
+    {
+      "lat": 37.40324,
+      "lon": -122.43973,
+      "low_speed_min_total": 16.1,
+      "visit_count": 1,
+      "dates": [
+        "2026-10-17"
+      ],
+      "activity_ids": [
+        24760317444
+      ],
+      "distance_from_moss_landing_nm": 47.8,
+      "bearing_from_moss_landing_deg_true": 319.0,
+      "cluster_radius_nm": 0.0
+    },
+    {
+      "lat": 36.95795,
+      "lon": -122.00518,
+      "low_speed_min_total": 14.2,
+      "visit_count": 1,
+      "dates": [
+        "2026-08-29"
+      ],
+      "activity_ids": [
+        24161680189
+      ],
+      "distance_from_moss_landing_nm": 14.1,
+      "bearing_from_moss_landing_deg_true": 311.0,
+      "cluster_radius_nm": 0.0
+    },
+    {
+      "lat": 37.50207,
+      "lon": -122.47772,
+      "low_speed_min_total": 13.7,
+      "visit_count": 1,
+      "dates": [
+        "2026-10-17"
+      ],
+      "activity_ids": [
+        24760317444
+      ],
+      "distance_from_moss_landing_nm": 53.5,
+      "bearing_from_moss_landing_deg_true": 322.0,
+      "cluster_radius_nm": 0.0
+    },
+    {
+      "lat": 37.4565,
+      "lon": -122.46975,
+      "low_speed_min_total": 12.8,
+      "visit_count": 1,
+      "dates": [
+        "2026-10-17"
+      ],
+      "activity_ids": [
+        24760317444
+      ],
+      "distance_from_moss_landing_nm": 51.1,
+      "bearing_from_moss_landing_deg_true": 320.0,
+      "cluster_radius_nm": 0.0
+    },
+    {
+      "lat": 36.94715,
+      "lon": -121.97076,
+      "low_speed_min_total": 10.2,
+      "visit_count": 1,
+      "dates": [
+        "2026-08-29"
+      ],
+      "activity_ids": [
+        24160848884
+      ],
+      "distance_from_moss_landing_nm": 12.4,
+      "bearing_from_moss_landing_deg_true": 314.0,
+      "cluster_radius_nm": 0.0
+    }
+  ],
+  "activities": [
+    {
+      "date": "2026-10-31",
+      "activity_id": 24921463478,
+      "title": "Monterey County Boating",
+      "gpx_title": "Monterey County Boating",
+      "gpx_path": "downloads/garmin-gpx/2026-10-31_24921463478.gpx",
+      "point_count": 4209,
+      "start_time_local": "2026-10-31T08:08:00-07:00",
+      "end_time_local": "2026-10-31T13:15:38-07:00",
+      "start_lat": 36.80837,
+      "start_lon": -121.78634,
+      "end_lat": 36.80269,
+      "end_lon": -121.78455,
+      "distance_nm": {
+        "activity_page": 33.23,
+        "gpx_calculated": 33.13
+      },
+      "duration_sec": 18458,
+      "duration_hms": "5:07:38",
+      "activity_page_time": "5:07:45",
+      "activity_page_time_sec": 18465,
+      "activity_page_moving_time_sec": 8336,
+      "activity_page_avg_sog_kt": 6.5,
+      "activity_page_max_sog_kt": 29.2,
+      "activity_page_avg_temp_f": 75.2,
+      "farthest_point_from_moss_landing": {
+        "lat": 36.65867,
+        "lon": -122.00415,
+        "distance_nm": 13.6,
+        "bearing_deg_true": 231.0,
+        "time_local": "2026-10-31T10:18:33-07:00",
+        "point_index": 1860
+      },
+      "low_speed_total_min": 206.4,
+      "low_speed_spots": [
+        {
+          "lat": 36.66248,
+          "lon": -122.00472,
+          "low_speed_min": 206.4,
+          "episode_count": 13,
+          "first_start_local": "2026-10-31T08:45:08-07:00",
+          "last_end_local": "2026-10-31T12:34:20-07:00",
+          "distance_from_moss_landing_nm": 13.5,
+          "bearing_from_moss_landing_deg_true": 231.0,
+          "cluster_radius_nm": 0.23
+        }
+      ]
+    },
+    {
+      "date": "2026-10-17",
+      "activity_id": 24760317444,
+      "title": "Boating",
+      "gpx_title": "Boating",
+      "gpx_path": "downloads/garmin-gpx/2026-10-17_24760317444.gpx",
+      "point_count": 3839,
+      "start_time_local": "2026-10-17T07:44:08-07:00",
+      "end_time_local": "2026-10-17T12:16:37-07:00",
+      "start_lat": 37.4875,
+      "start_lon": -122.48084,
+      "end_lat": 37.50263,
+      "end_lon": -122.47726,
+      "distance_nm": {
+        "activity_page": 15.79,
+        "gpx_calculated": 15.65
+      },
+      "duration_sec": 16349,
+      "duration_hms": "4:32:29",
+      "activity_page_time": "4:32:29",
+      "activity_page_time_sec": 16349,
+      "activity_page_moving_time_sec": 6250,
+      "activity_page_avg_sog_kt": 3.5,
+      "activity_page_max_sog_kt": 26.7,
+      "activity_page_avg_temp_f": 80.6,
+      "farthest_point_from_moss_landing": {
+        "lat": 37.50261,
+        "lon": -122.47734,
+        "distance_nm": 53.5,
+        "bearing_deg_true": 322.0,
+        "time_local": "2026-10-17T12:16:10-07:00",
+        "point_index": 3827
+      },
+      "low_speed_total_min": 189.2,
+      "low_speed_spots": [
+        {
+          "lat": 37.41585,
+          "lon": -122.46403,
+          "low_speed_min": 131.7,
+          "episode_count": 4,
+          "first_start_local": "2026-10-17T09:22:21-07:00",
+          "last_end_local": "2026-10-17T11:37:10-07:00",
+          "distance_from_moss_landing_nm": 49.1,
+          "bearing_from_moss_landing_deg_true": 319.0,
+          "cluster_radius_nm": 0.04
+        },
+        {
+          "lat": 37.40324,
+          "lon": -122.43973,
+          "low_speed_min": 16.1,
+          "episode_count": 1,
+          "first_start_local": "2026-10-17T08:25:08-07:00",
+          "last_end_local": "2026-10-17T08:41:13-07:00",
+          "distance_from_moss_landing_nm": 47.8,
+          "bearing_from_moss_landing_deg_true": 319.0,
+          "cluster_radius_nm": 0.0
+        },
+        {
+          "lat": 37.41661,
+          "lon": -122.4698,
+          "low_speed_min": 15.1,
+          "episode_count": 1,
+          "first_start_local": "2026-10-17T09:03:34-07:00",
+          "last_end_local": "2026-10-17T09:18:37-07:00",
+          "distance_from_moss_landing_nm": 49.3,
+          "bearing_from_moss_landing_deg_true": 319.0,
+          "cluster_radius_nm": 0.0
+        },
+        {
+          "lat": 37.50207,
+          "lon": -122.47772,
+          "low_speed_min": 13.7,
+          "episode_count": 1,
+          "first_start_local": "2026-10-17T12:02:55-07:00",
+          "last_end_local": "2026-10-17T12:16:34-07:00",
+          "distance_from_moss_landing_nm": 53.5,
+          "bearing_from_moss_landing_deg_true": 322.0,
+          "cluster_radius_nm": 0.0
+        },
+        {
+          "lat": 37.4565,
+          "lon": -122.46975,
+          "low_speed_min": 12.8,
+          "episode_count": 1,
+          "first_start_local": "2026-10-17T07:54:26-07:00",
+          "last_end_local": "2026-10-17T08:07:11-07:00",
+          "distance_from_moss_landing_nm": 51.1,
+          "bearing_from_moss_landing_deg_true": 320.0,
+          "cluster_radius_nm": 0.0
+        }
+      ]
+    },
+    {
+      "date": "2026-10-03",
+      "activity_id": 24594693383,
+      "title": "Boating",
+      "gpx_title": "Boating",
+      "gpx_path": "downloads/garmin-gpx/2026-10-03_24594693383.gpx",
+      "point_count": 3778,
+      "start_time_local": "2026-10-03T07:33:22-07:00",
+      "end_time_local": "2026-10-03T12:28:01-07:00",
+      "start_lat": 36.79672,
+      "start_lon": -121.80809,
+      "end_lat": 36.79626,
+      "end_lon": -121.80042,
+      "distance_nm": {
+        "activity_page": 31.15,
+        "gpx_calculated": 31.05
+      },
+      "duration_sec": 17679,
+      "duration_hms": "4:54:39",
+      "activity_page_time": "4:54:41",
+      "activity_page_time_sec": 17681,
+      "activity_page_moving_time_sec": 10162,
+      "activity_page_avg_sog_kt": 6.3,
+      "activity_page_max_sog_kt": 28.9,
+      "activity_page_avg_temp_f": 82.4,
+      "farthest_point_from_moss_landing": {
+        "lat": 36.66339,
+        "lon": -122.00808,
+        "distance_nm": 13.6,
+        "bearing_deg_true": 232.0,
+        "time_local": "2026-10-03T08:54:42-07:00",
+        "point_index": 1154
+      },
+      "low_speed_total_min": 191.3,
+      "low_speed_spots": [
+        {
+          "lat": 36.66717,
+          "lon": -122.00313,
+          "low_speed_min": 147.2,
+          "episode_count": 4,
+          "first_start_local": "2026-10-03T08:08:02-07:00",
+          "last_end_local": "2026-10-03T10:51:14-07:00",
+          "distance_from_moss_landing_nm": 13.3,
+          "bearing_from_moss_landing_deg_true": 232.0,
+          "cluster_radius_nm": 0.1
+        },
+        {
+          "lat": 36.77386,
+          "lon": -121.83659,
+          "low_speed_min": 44.2,
+          "episode_count": 1,
+          "first_start_local": "2026-10-03T11:37:18-07:00",
+          "last_end_local": "2026-10-03T12:21:28-07:00",
+          "distance_from_moss_landing_nm": 3.0,
+          "bearing_from_moss_landing_deg_true": 235.0,
+          "cluster_radius_nm": 0.0
+        }
+      ]
+    },
+    {
+      "date": "2026-09-28",
+      "activity_id": 24530661509,
+      "title": "Monterey County Boating",
+      "gpx_title": "Monterey County Boating",
+      "gpx_path": "downloads/garmin-gpx/2026-09-28_24530661509.gpx",
+      "point_count": 1565,
+      "start_time_local": "2026-09-28T07:16:58-07:00",
+      "end_time_local": "2026-09-28T09:06:12-07:00",
+      "start_lat": 36.81154,
+      "start_lon": -121.7871,
+      "end_lat": 36.81158,
+      "end_lon": -121.78663,
+      "distance_nm": {
+        "activity_page": 5.7,
+        "gpx_calculated": 5.66
+      },
+      "duration_sec": 6554,
+      "duration_hms": "1:49:14",
+      "activity_page_time": "1:49:21",
+      "activity_page_time_sec": 6561,
+      "activity_page_moving_time_sec": 3229,
+      "activity_page_avg_sog_kt": 3.1,
+      "activity_page_max_sog_kt": 24.5,
+      "activity_page_avg_temp_f": 77.0,
+      "farthest_point_from_moss_landing": {
+        "lat": 36.78739,
+        "lon": -121.82078,
+        "distance_nm": 2.0,
+        "bearing_deg_true": 241.0,
+        "time_local": "2026-09-28T07:40:49-07:00",
+        "point_index": 362
+      },
+      "low_speed_total_min": 61.4,
+      "low_speed_spots": [
+        {
+          "lat": 36.78857,
+          "lon": -121.82123,
+          "low_speed_min": 23.2,
+          "episode_count": 1,
+          "first_start_local": "2026-09-28T07:40:01-07:00",
+          "last_end_local": "2026-09-28T08:03:14-07:00",
+          "distance_from_moss_landing_nm": 1.9,
+          "bearing_from_moss_landing_deg_true": 243.0,
+          "cluster_radius_nm": 0.0
+        },
+        {
+          "lat": 36.79727,
+          "lon": -121.81322,
+          "low_speed_min": 23.2,
+          "episode_count": 1,
+          "first_start_local": "2026-09-28T08:23:20-07:00",
+          "last_end_local": "2026-09-28T08:46:35-07:00",
+          "distance_from_moss_landing_nm": 1.4,
+          "bearing_from_moss_landing_deg_true": 255.0,
+          "cluster_radius_nm": 0.0
+        },
+        {
+          "lat": 36.79322,
+          "lon": -121.82054,
+          "low_speed_min": 14.9,
+          "episode_count": 1,
+          "first_start_local": "2026-09-28T08:05:40-07:00",
+          "last_end_local": "2026-09-28T08:20:34-07:00",
+          "distance_from_moss_landing_nm": 1.8,
+          "bearing_from_moss_landing_deg_true": 251.0,
+          "cluster_radius_nm": 0.0
+        }
+      ]
+    },
+    {
+      "date": "2026-09-12",
+      "activity_id": 24338375095,
+      "title": "Boating",
+      "gpx_title": "Boating",
+      "gpx_path": "downloads/garmin-gpx/2026-09-12_24338375095.gpx",
+      "point_count": 4669,
+      "start_time_local": "2026-09-12T07:36:02-07:00",
+      "end_time_local": "2026-09-12T13:07:38-07:00",
+      "start_lat": 36.63986,
+      "start_lon": -121.91151,
+      "end_lat": 36.60924,
+      "end_lon": -121.89504,
+      "distance_nm": {
+        "activity_page": 20.51,
+        "gpx_calculated": 20.41
+      },
+      "duration_sec": 19896,
+      "duration_hms": "5:31:36",
+      "activity_page_time": "5:31:41",
+      "activity_page_time_sec": 19901,
+      "activity_page_moving_time_sec": 10943,
+      "activity_page_avg_sog_kt": 3.7,
+      "activity_page_max_sog_kt": 25.0,
+      "activity_page_avg_temp_f": 81.7,
+      "farthest_point_from_moss_landing": {
+        "lat": 36.65134,
+        "lon": -122.00374,
+        "distance_nm": 13.9,
+        "bearing_deg_true": 229.0,
+        "time_local": "2026-09-12T09:50:27-07:00",
+        "point_index": 1992
+      },
+      "low_speed_total_min": 249.4,
+      "low_speed_spots": [
+        {
+          "lat": 36.65887,
+          "lon": -122.0041,
+          "low_speed_min": 186.8,
+          "episode_count": 6,
+          "first_start_local": "2026-09-12T08:46:49-07:00",
+          "last_end_local": "2026-09-12T12:11:18-07:00",
+          "distance_from_moss_landing_nm": 13.6,
+          "bearing_from_moss_landing_deg_true": 231.0,
+          "cluster_radius_nm": 0.24
+        },
+        {
+          "lat": 36.60914,
+          "lon": -121.89428,
+          "low_speed_min": 32.0,
+          "episode_count": 1,
+          "first_start_local": "2026-09-12T12:35:33-07:00",
+          "last_end_local": "2026-09-12T13:07:35-07:00",
+          "distance_from_moss_landing_nm": 12.8,
+          "bearing_from_moss_landing_deg_true": 204.0,
+          "cluster_radius_nm": 0.0
+        },
+        {
+          "lat": 36.6288,
+          "lon": -121.97348,
+          "low_speed_min": 30.6,
+          "episode_count": 1,
+          "first_start_local": "2026-09-12T07:51:02-07:00",
+          "last_end_local": "2026-09-12T08:21:39-07:00",
+          "distance_from_moss_landing_nm": 13.8,
+          "bearing_from_moss_landing_deg_true": 221.0,
+          "cluster_radius_nm": 0.0
+        }
+      ]
+    },
+    {
+      "date": "2026-08-29",
+      "activity_id": 24161680189,
+      "title": "Boating",
+      "gpx_title": "Boating",
+      "gpx_path": "downloads/garmin-gpx/2026-08-29_24161680189.gpx",
+      "point_count": 988,
+      "start_time_local": "2026-08-29T07:07:44-07:00",
+      "end_time_local": "2026-08-29T08:06:32-07:00",
+      "start_lat": 36.94955,
+      "start_lon": -121.95477,
+      "end_lat": 36.95752,
+      "end_lon": -122.00612,
+      "distance_nm": {
+        "activity_page": 4.51,
+        "gpx_calculated": 4.49
+      },
+      "duration_sec": 3528,
+      "duration_hms": "0:58:48",
+      "activity_page_time": "58:48",
+      "activity_page_time_sec": 3528,
+      "activity_page_moving_time_sec": 2266,
+      "activity_page_avg_sog_kt": 4.6,
+      "activity_page_max_sog_kt": 22.2,
+      "activity_page_avg_temp_f": 64.4,
+      "farthest_point_from_moss_landing": {
+        "lat": 36.95833,
+        "lon": -122.00584,
+        "distance_nm": 14.1,
+        "bearing_deg_true": 311.0,
+        "time_local": "2026-08-29T08:05:52-07:00",
+        "point_index": 967
+      },
+      "low_speed_total_min": 14.2,
+      "low_speed_spots": [
+        {
+          "lat": 36.95795,
+          "lon": -122.00518,
+          "low_speed_min": 14.2,
+          "episode_count": 1,
+          "first_start_local": "2026-08-29T07:51:58-07:00",
+          "last_end_local": "2026-08-29T08:06:07-07:00",
+          "distance_from_moss_landing_nm": 14.1,
+          "bearing_from_moss_landing_deg_true": 311.0,
+          "cluster_radius_nm": 0.0
+        }
+      ]
+    },
+    {
+      "date": "2026-08-29",
+      "activity_id": 24160848884,
+      "title": "Boating",
+      "gpx_title": "Boating",
+      "gpx_path": "downloads/garmin-gpx/2026-08-29_24160848884.gpx",
+      "point_count": 3168,
+      "start_time_local": "2026-08-29T03:27:19-07:00",
+      "end_time_local": "2026-08-29T07:05:46-07:00",
+      "start_lat": 36.94619,
+      "start_lon": -121.98704,
+      "end_lat": 36.94818,
+      "end_lon": -121.95259,
+      "distance_nm": {
+        "activity_page": 9.43,
+        "gpx_calculated": 9.39
+      },
+      "duration_sec": 13107,
+      "duration_hms": "3:38:27",
+      "activity_page_time": "3:38:28",
+      "activity_page_time_sec": 13108,
+      "activity_page_moving_time_sec": 7600,
+      "activity_page_avg_sog_kt": 2.6,
+      "activity_page_max_sog_kt": 21.4,
+      "activity_page_avg_temp_f": 68.0,
+      "farthest_point_from_moss_landing": {
+        "lat": 36.94004,
+        "lon": -122.01637,
+        "distance_nm": 13.8,
+        "bearing_deg_true": 307.0,
+        "time_local": "2026-08-29T05:39:43-07:00",
+        "point_index": 1859
+      },
+      "low_speed_total_min": 134.4,
+      "low_speed_spots": [
+        {
+          "lat": 36.93703,
+          "lon": -122.00937,
+          "low_speed_min": 47.2,
+          "episode_count": 1,
+          "first_start_local": "2026-08-29T04:03:35-07:00",
+          "last_end_local": "2026-08-29T04:50:45-07:00",
+          "distance_from_moss_landing_nm": 13.4,
+          "bearing_from_moss_landing_deg_true": 307.0,
+          "cluster_radius_nm": 0.0
+        },
+        {
+          "lat": 36.94019,
+          "lon": -122.01392,
+          "low_speed_min": 28.0,
+          "episode_count": 1,
+          "first_start_local": "2026-08-29T05:12:22-07:00",
+          "last_end_local": "2026-08-29T05:40:21-07:00",
+          "distance_from_moss_landing_nm": 13.7,
+          "bearing_from_moss_landing_deg_true": 307.0,
+          "cluster_radius_nm": 0.0
+        },
+        {
+          "lat": 36.94297,
+          "lon": -121.99159,
+          "low_speed_min": 18.7,
+          "episode_count": 1,
+          "first_start_local": "2026-08-29T03:28:44-07:00",
+          "last_end_local": "2026-08-29T03:47:28-07:00",
+          "distance_from_moss_landing_nm": 13.0,
+          "bearing_from_moss_landing_deg_true": 310.0,
+          "cluster_radius_nm": 0.0
+        },
+        {
+          "lat": 36.95241,
+          "lon": -121.96387,
+          "low_speed_min": 16.7,
+          "episode_count": 1,
+          "first_start_local": "2026-08-29T06:32:27-07:00",
+          "last_end_local": "2026-08-29T06:49:09-07:00",
+          "distance_from_moss_landing_nm": 12.4,
+          "bearing_from_moss_landing_deg_true": 316.0,
+          "cluster_radius_nm": 0.0
+        },
+        {
+          "lat": 36.94026,
+          "lon": -121.99811,
+          "low_speed_min": 13.6,
+          "episode_count": 1,
+          "first_start_local": "2026-08-29T03:48:39-07:00",
+          "last_end_local": "2026-08-29T04:02:15-07:00",
+          "distance_from_moss_landing_nm": 13.1,
+          "bearing_from_moss_landing_deg_true": 309.0,
+          "cluster_radius_nm": 0.0
+        },
+        {
+          "lat": 36.94715,
+          "lon": -121.97076,
+          "low_speed_min": 10.2,
+          "episode_count": 1,
+          "first_start_local": "2026-08-29T06:19:32-07:00",
+          "last_end_local": "2026-08-29T06:29:45-07:00",
+          "distance_from_moss_landing_nm": 12.4,
+          "bearing_from_moss_landing_deg_true": 314.0,
+          "cluster_radius_nm": 0.0
+        }
+      ]
+    },
+    {
+      "date": "2026-08-22",
+      "activity_id": 24077421751,
+      "title": "Boating",
+      "gpx_title": "Boating",
+      "gpx_path": "downloads/garmin-gpx/2026-08-22_24077421751.gpx",
+      "point_count": 2623,
+      "start_time_local": "2026-08-22T10:22:16-07:00",
+      "end_time_local": "2026-08-22T13:12:55-07:00",
+      "start_lat": 36.92558,
+      "start_lon": -122.02839,
+      "end_lat": 36.96509,
+      "end_lon": -122.00077,
+      "distance_nm": {
+        "activity_page": 4.25,
+        "gpx_calculated": 4.25
+      },
+      "duration_sec": 10239,
+      "duration_hms": "2:50:39",
+      "activity_page_time": "2:50:40",
+      "activity_page_time_sec": 10240,
+      "activity_page_moving_time_sec": 2842,
+      "activity_page_avg_sog_kt": 1.5,
+      "activity_page_max_sog_kt": 20.9,
+      "activity_page_avg_temp_f": 77.0,
+      "farthest_point_from_moss_landing": {
+        "lat": 36.965,
+        "lon": -122.00098,
+        "distance_nm": 14.2,
+        "bearing_deg_true": 313.0,
+        "time_local": "2026-08-22T12:35:39-07:00",
+        "point_index": 2042
+      },
+      "low_speed_total_min": 146.1,
+      "low_speed_spots": [
+        {
+          "lat": 36.92841,
+          "lon": -122.02652,
+          "low_speed_min": 58.0,
+          "episode_count": 1,
+          "first_start_local": "2026-08-22T10:22:16-07:00",
+          "last_end_local": "2026-08-22T11:20:19-07:00",
+          "distance_from_moss_landing_nm": 13.8,
+          "bearing_from_moss_landing_deg_true": 303.0,
+          "cluster_radius_nm": 0.0
+        },
+        {
+          "lat": 36.96452,
+          "lon": -122.00088,
+          "low_speed_min": 36.0,
+          "episode_count": 2,
+          "first_start_local": "2026-08-22T12:36:39-07:00",
+          "last_end_local": "2026-08-22T13:12:55-07:00",
+          "distance_from_moss_landing_nm": 14.2,
+          "bearing_from_moss_landing_deg_true": 313.0,
+          "cluster_radius_nm": 0.05
+        },
+        {
+          "lat": 36.94007,
+          "lon": -122.00324,
+          "low_speed_min": 29.3,
+          "episode_count": 1,
+          "first_start_local": "2026-08-22T11:50:46-07:00",
+          "last_end_local": "2026-08-22T12:20:02-07:00",
+          "distance_from_moss_landing_nm": 13.3,
+          "bearing_from_moss_landing_deg_true": 308.0,
+          "cluster_radius_nm": 0.0
+        },
+        {
+          "lat": 36.93482,
+          "lon": -122.00827,
+          "low_speed_min": 22.8,
+          "episode_count": 1,
+          "first_start_local": "2026-08-22T11:25:20-07:00",
+          "last_end_local": "2026-08-22T11:48:06-07:00",
+          "distance_from_moss_landing_nm": 13.3,
+          "bearing_from_moss_landing_deg_true": 306.0,
+          "cluster_radius_nm": 0.0
+        }
+      ]
+    },
+    {
+      "date": "2026-05-02",
+      "activity_id": 22742147059,
+      "title": "Santa Cruz County Boating",
+      "gpx_title": "Santa Cruz County Boating",
+      "gpx_path": "downloads/garmin-gpx/2026-05-02_22742147059.gpx",
+      "point_count": 4989,
+      "start_time_local": "2026-05-02T06:51:40-07:00",
+      "end_time_local": "2026-05-02T12:38:53-07:00",
+      "start_lat": 36.96196,
+      "start_lon": -122.00204,
+      "end_lat": 36.96318,
+      "end_lon": -122.00028,
+      "distance_nm": {
+        "activity_page": 10.97,
+        "gpx_calculated": 10.93
+      },
+      "duration_sec": 20833,
+      "duration_hms": "5:47:13",
+      "activity_page_time": "5:47:02",
+      "activity_page_time_sec": 20822,
+      "activity_page_moving_time_sec": 5790,
+      "activity_page_avg_sog_kt": 1.9,
+      "activity_page_max_sog_kt": 18.9,
+      "activity_page_avg_temp_f": 73.4,
+      "farthest_point_from_moss_landing": {
+        "lat": 36.96539,
+        "lon": -122.00087,
+        "distance_nm": 14.2,
+        "bearing_deg_true": 313.0,
+        "time_local": "2026-05-02T12:37:23-07:00",
+        "point_index": 4957
+      },
+      "low_speed_total_min": 277.4,
+      "low_speed_spots": [
+        {
+          "lat": 36.94007,
+          "lon": -122.00371,
+          "low_speed_min": 119.6,
+          "episode_count": 5,
+          "first_start_local": "2026-05-02T07:11:11-07:00",
+          "last_end_local": "2026-05-02T11:30:37-07:00",
+          "distance_from_moss_landing_nm": 13.3,
+          "bearing_from_moss_landing_deg_true": 308.0,
+          "cluster_radius_nm": 0.06
+        },
+        {
+          "lat": 36.96432,
+          "lon": -122.00092,
+          "low_speed_min": 58.9,
+          "episode_count": 2,
+          "first_start_local": "2026-05-02T11:38:27-07:00",
+          "last_end_local": "2026-05-02T12:37:38-07:00",
+          "distance_from_moss_landing_nm": 14.2,
+          "bearing_from_moss_landing_deg_true": 313.0,
+          "cluster_radius_nm": 0.04
+        },
+        {
+          "lat": 36.9263,
+          "lon": -122.01452,
+          "low_speed_min": 52.9,
+          "episode_count": 1,
+          "first_start_local": "2026-05-02T09:52:47-07:00",
+          "last_end_local": "2026-05-02T10:45:43-07:00",
+          "distance_from_moss_landing_nm": 13.3,
+          "bearing_from_moss_landing_deg_true": 304.0,
+          "cluster_radius_nm": 0.0
+        },
+        {
+          "lat": 36.92648,
+          "lon": -122.02171,
+          "low_speed_min": 46.0,
+          "episode_count": 2,
+          "first_start_local": "2026-05-02T07:46:37-07:00",
+          "last_end_local": "2026-05-02T08:34:12-07:00",
+          "distance_from_moss_landing_nm": 13.6,
+          "bearing_from_moss_landing_deg_true": 303.0,
+          "cluster_radius_nm": 0.03
+        }
+      ]
+    },
+    {
+      "date": "2026-04-18",
+      "activity_id": 22574496333,
+      "title": "Boating",
+      "gpx_title": "Boating",
+      "gpx_path": "downloads/garmin-gpx/2026-04-18_22574496333.gpx",
+      "point_count": 3033,
+      "start_time_local": "2026-04-18T07:11:06-07:00",
+      "end_time_local": "2026-04-18T11:17:56-07:00",
+      "start_lat": 36.89167,
+      "start_lon": -122.04568,
+      "end_lat": 36.91992,
+      "end_lon": -122.04074,
+      "distance_nm": {
+        "activity_page": 19.95,
+        "gpx_calculated": 19.9
+      },
+      "duration_sec": 14810,
+      "duration_hms": "4:06:50",
+      "activity_page_time": "4:06:56",
+      "activity_page_time_sec": 14816,
+      "activity_page_moving_time_sec": 9312,
+      "activity_page_avg_sog_kt": 4.8,
+      "activity_page_max_sog_kt": 13.5,
+      "activity_page_avg_temp_f": 84.2,
+      "farthest_point_from_moss_landing": {
+        "lat": 36.86548,
+        "lon": -122.15379,
+        "distance_nm": 18.1,
+        "bearing_deg_true": 282.0,
+        "time_local": "2026-04-18T09:44:59-07:00",
+        "point_index": 1935
+      },
+      "low_speed_total_min": 122.5,
+      "low_speed_spots": [
+        {
+          "lat": 36.81224,
+          "lon": -122.08795,
+          "low_speed_min": 75.5,
+          "episode_count": 4,
+          "first_start_local": "2026-04-18T07:42:26-07:00",
+          "last_end_local": "2026-04-18T09:22:45-07:00",
+          "distance_from_moss_landing_nm": 14.6,
+          "bearing_from_moss_landing_deg_true": 272.0,
+          "cluster_radius_nm": 0.19
+        },
+        {
+          "lat": 36.86386,
+          "lon": -122.15182,
+          "low_speed_min": 47.0,
+          "episode_count": 1,
+          "first_start_local": "2026-04-18T09:44:30-07:00",
+          "last_end_local": "2026-04-18T10:31:29-07:00",
+          "distance_from_moss_landing_nm": 18.0,
+          "bearing_from_moss_landing_deg_true": 282.0,
+          "cluster_radius_nm": 0.0
+        }
+      ]
+    },
+    {
+      "date": "2026-02-12",
+      "activity_id": 21849795844,
+      "title": "Boating",
+      "gpx_title": "Boating",
+      "gpx_path": "downloads/garmin-gpx/2026-02-12_21849795844.gpx",
+      "point_count": 393,
+      "start_time_local": "2026-02-12T12:16:31-08:00",
+      "end_time_local": "2026-02-12T13:00:46-08:00",
+      "start_lat": 36.64565,
+      "start_lon": -121.93094,
+      "end_lat": 36.6417,
+      "end_lon": -121.91335,
+      "distance_nm": {
+        "activity_page": 1.38,
+        "gpx_calculated": 1.44
+      },
+      "duration_sec": 2655,
+      "duration_hms": "0:44:15",
+      "activity_page_time": "27:00",
+      "activity_page_time_sec": 1620,
+      "activity_page_moving_time_sec": 757,
+      "activity_page_avg_sog_kt": 3.1,
+      "activity_page_max_sog_kt": 16.7,
+      "activity_page_avg_temp_f": 78.8,
+      "farthest_point_from_moss_landing": {
+        "lat": 36.64565,
+        "lon": -121.93094,
+        "distance_nm": 11.8,
+        "bearing_deg_true": 217.0,
+        "time_local": "2026-02-12T12:16:31-08:00",
+        "point_index": 0
+      },
+      "low_speed_total_min": 27.9,
+      "low_speed_spots": [
+        {
+          "lat": 36.64206,
+          "lon": -121.91302,
+          "low_speed_min": 27.9,
+          "episode_count": 1,
+          "first_start_local": "2026-02-12T12:32:52-08:00",
+          "last_end_local": "2026-02-12T13:00:46-08:00",
+          "distance_from_moss_landing_nm": 11.5,
+          "bearing_from_moss_landing_deg_true": 213.0,
+          "cluster_radius_nm": 0.0,
+          "pause_gap_min": 17.2
+        }
+      ]
+    }
+  ]
+}

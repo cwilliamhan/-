@@ -1,0 +1,594 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>Sea Hunt 24 · 모스랜딩 항로·스팟 지도</title>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin="">
+  <style>
+    :root {
+      --bg: #f6f8fa;
+      --surface: #ffffff;
+      --ink: #0f172a;
+      --muted: #526071;
+      --border: #d9e2ec;
+      --accent: #0b6e99;
+      --accent-soft: #e6f4fa;
+      --hot: #d9480f;
+      --warm: #f08c00;
+      --radius: 12px;
+      --shadow: 0 6px 24px rgba(15, 23, 42, 0.12);
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0; height: 100%;
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Segoe UI", Roboto, sans-serif;
+      color: var(--ink);
+      background: var(--bg);
+      overflow: hidden;
+    }
+    .app {
+      display: grid;
+      grid-template-columns: 340px 1fr;
+      height: 100%;
+    }
+    .sidebar {
+      display: flex;
+      flex-direction: column;
+      background: var(--surface);
+      border-right: 1px solid var(--border);
+      min-height: 0;
+      z-index: 500;
+    }
+    .header {
+      padding: 16px 16px 12px;
+      border-bottom: 1px solid var(--border);
+    }
+    .header h1 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+    }
+    .header .sub {
+      margin-top: 4px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      margin-top: 12px;
+    }
+    .stat {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 6px;
+      text-align: center;
+    }
+    .stat .val {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+    }
+    .stat .lbl {
+      font-size: 11px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border-bottom: 1px solid var(--border);
+      background: var(--surface);
+    }
+    .tab-btn {
+      border: 0;
+      background: transparent;
+      padding: 11px 8px;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--muted);
+      cursor: pointer;
+      border-bottom: 2px solid transparent;
+    }
+    .tab-btn.active {
+      color: var(--accent);
+      border-bottom-color: var(--accent);
+    }
+    .controls {
+      padding: 10px 14px;
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+      font-size: 12.5px;
+    }
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--ink);
+      border-radius: 8px;
+      padding: 6px 10px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .btn:hover { background: var(--bg); }
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #fff;
+    }
+    .btn-primary:hover { opacity: 0.92; }
+    .speed-wrap {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-left: auto;
+      color: var(--muted);
+    }
+    .speed-wrap input {
+      width: 48px;
+      padding: 4px 5px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      font-size: 12px;
+      text-align: center;
+    }
+    .list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 10px 12px 24px;
+    }
+    .item {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 10px 11px;
+      margin-bottom: 8px;
+      background: var(--surface);
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .item:hover {
+      border-color: var(--accent);
+      background: #f8fbfd;
+    }
+    .item-top {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .item-top input[type="checkbox"] {
+      width: 16px;
+      height: 16px;
+      accent-color: var(--accent);
+      flex: 0 0 auto;
+    }
+    .swatch {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      flex: 0 0 auto;
+    }
+    .item-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      flex: 1;
+      min-width: 0;
+    }
+    .badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      white-space: nowrap;
+    }
+    .badge-hot {
+      background: #fff0eb;
+      color: var(--hot);
+    }
+    .item-meta {
+      margin-top: 5px;
+      padding-left: 24px;
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.45;
+      font-variant-numeric: tabular-nums;
+    }
+    .item-meta.no-pad { padding-left: 0; }
+    .map-wrap {
+      position: relative;
+      height: 100%;
+      min-width: 0;
+    }
+    #map {
+      width: 100%;
+      height: 100%;
+    }
+    .mobile-toggle {
+      display: none;
+      position: fixed;
+      top: max(12px, env(safe-area-inset-top));
+      left: 12px;
+      z-index: 700;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+      border-radius: 10px;
+      padding: 9px 12px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+      cursor: pointer;
+    }
+    .popup-box {
+      font-size: 12.5px;
+      line-height: 1.5;
+      min-width: 200px;
+    }
+    .popup-box strong { font-size: 13.5px; }
+    .popup-actions {
+      display: flex;
+      gap: 6px;
+      margin-top: 8px;
+      flex-wrap: wrap;
+    }
+    .popup-actions a, .popup-actions button {
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 4px 8px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .gpx-note {
+      padding: 8px 14px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--muted);
+      background: var(--bg);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .hidden { display: none !important; }
+    @media (max-width: 820px) {
+      .app { grid-template-columns: 1fr; }
+      .mobile-toggle { display: inline-flex; align-items: center; gap: 6px; }
+      .sidebar {
+        position: fixed;
+        inset: 0 auto 0 0;
+        width: min(330px, 88vw);
+        box-shadow: var(--shadow);
+        transform: translateX(-105%);
+        transition: transform 0.2s ease;
+        padding-top: env(safe-area-inset-top);
+      }
+      .sidebar.open { transform: translateX(0); }
+    }
+  </style>
+</head>
+<body>
+  <button class="mobile-toggle" id="mobileToggle">☰ 항로 · 스팟</button>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <div class="header">
+        <h1>Sea Hunt 24 · 모스랜딩</h1>
+        <div class="sub">2026 Garmin 보트 항로 & 저속 낚시 스팟 지도</div>
+        <div class="stats">
+          <div class="stat"><div class="val" id="statTrips">-</div><div class="lbl">출조</div></div>
+          <div class="stat"><div class="val" id="statNm">-</div><div class="lbl">총 항해 NM</div></div>
+          <div class="stat"><div class="val" id="statHours">-</div><div class="lbl">저속 체류</div></div>
+        </div>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" data-tab="tracks">항로 (11)</button>
+        <button class="tab-btn" data-tab="spots">주요 스팟 (22)</button>
+      </div>
+
+      <div class="controls">
+        <button class="btn" id="allOnBtn">전체 켜기</button>
+        <button class="btn" id="allOffBtn">전체 끄기</button>
+        <button class="btn" id="fitAllBtn">전체 보기</button>
+        <label class="speed-wrap">순항
+          <input type="number" id="cruiseKt" value="22" min="5" max="40" step="1"> kt
+        </label>
+      </div>
+
+      <div class="list" id="tracksList"></div>
+      <div class="list hidden" id="spotsList"></div>
+
+      <div class="gpx-note">
+        <span>새 `.gpx` 겹쳐 보기</span>
+        <label class="btn btn-primary" style="cursor:pointer;">
+          GPX 열기
+          <input type="file" id="gpxFile" accept=".gpx,application/gpx+xml" style="display:none;">
+        </label>
+      </div>
+    </aside>
+
+    <main class="map-wrap">
+      <div id="map"></div>
+    </main>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+  <script>
+    const HARBOR = { lat: 36.803103, lon: -121.785150, name: "Moss Landing Harbor" };
+    const PALETTE = [
+      "#d9480f", "#0b6e99", "#2b8a3e", "#862e9c",
+      "#e67700", "#1864ab", "#c2255c", "#087f5b",
+      "#5c940d", "#5f3dc4", "#364fc7"
+    ];
+
+    const map = L.map("map", { zoomControl: true }).setView([HARBOR.lat, HARBOR.lon], 10);
+
+    const baseOcean = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Ocean/World_Ocean_Base/MapServer/tile/{z}/{y}/{x}", {
+      attribution: "Tiles © Esri Ocean", maxZoom: 16
+    });
+    const baseOceanRef = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/Ocean/World_Ocean_Reference/MapServer/tile/{z}/{y}/{x}", {
+      maxZoom: 16
+    });
+    const oceanGroup = L.layerGroup([baseOcean, baseOceanRef]).addTo(map);
+    const voyager = L.tileLayer("https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png", {
+      attribution: "© OpenStreetMap © CARTO", maxZoom: 19
+    });
+    const dark = L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
+      attribution: "© OpenStreetMap © CARTO", maxZoom: 19
+    });
+    const osm = L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      attribution: "© OpenStreetMap contributors", maxZoom: 19
+    });
+
+    const tracksOverlay = L.layerGroup().addTo(map);
+    const spotsOverlay = L.layerGroup().addTo(map);
+    const importedOverlay = L.layerGroup().addTo(map);
+
+    L.control.layers(
+      { "해양도 (ESRI Ocean)": oceanGroup, "일반 지도 (Voyager)": voyager, "다크 마린": dark, "OpenStreetMap": osm },
+      { "보트 항로": tracksOverlay, "저속 낚시 스팟": spotsOverlay, "불러온 GPX": importedOverlay },
+      { position: "topright" }
+    ).addTo(map);
+
+    const harborMarker = L.marker([HARBOR.lat, HARBOR.lon]).addTo(map).bindPopup(
+      `<div class="popup-box"><strong>⚓ 모스랜딩 항구 (출항 기준)</strong><br>${HARBOR.lat.toFixed(6)}, ${HARBOR.lon.toFixed(6)}<div class="popup-actions"><a target="_blank" href="https://maps.google.com/?q=${HARBOR.lat},${HARBOR.lon}">Google 지도</a></div></div>`
+    );
+
+    let summaryData = null;
+    const trackLayers = new Map();
+    const spotMarkers = [];
+
+    function fmtDuration(sec) {
+      if (!sec) return "-";
+      const h = Math.floor(sec / 3600);
+      const m = Math.round((sec % 3600) / 60);
+      return h > 0 ? `${h}h ${m}m` : `${m}m`;
+    }
+    function etaText(nm) {
+      const kt = Math.max(5, Number(document.getElementById("cruiseKt").value) || 22);
+      const mins = Math.round((nm / kt) * 60);
+      return mins >= 60 ? `${Math.floor(mins / 60)}h ${mins % 60}m` : `${mins}m`;
+    }
+    function haversineNm(lat1, lon1, lat2, lon2) {
+      const R = 3440.065;
+      const dLat = (lat2 - lat1) * Math.PI / 180;
+      const dLon = (lon2 - lon1) * Math.PI / 180;
+      const a = Math.sin(dLat / 2) ** 2 + Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) * Math.sin(dLon / 2) ** 2;
+      return 2 * R * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+    }
+    function copyText(txt, btn) {
+      navigator.clipboard?.writeText(txt).then(() => {
+        const old = btn.textContent;
+        btn.textContent = "복사됨!";
+        setTimeout(() => { btn.textContent = old; }, 1100);
+      });
+    }
+    window.copySpotCoord = (txt, id) => {
+      const el = document.getElementById(id);
+      copyText(txt, el || { textContent: "" });
+    };
+
+    function buildTrackPopup(act, color) {
+      const nm = act.distance_nm.activity_page ?? act.distance_nm.gpx_calculated;
+      const far = act.farthest_point_from_moss_landing;
+      const avgTemp = act.activity_page_avg_temp_f ? `${act.activity_page_avg_temp_f}°F` : "-";
+      const maxSog = act.activity_page_max_sog_kt ? `${act.activity_page_max_sog_kt} kt` : "-";
+      const avgSog = act.activity_page_avg_sog_kt ? `${act.activity_page_avg_sog_kt} kt` : "-";
+      return `<div class="popup-box">
+        <strong style="color:${color}">● ${act.date} · ${act.title}</strong><br>
+        거리 <b>${nm} NM</b> · 시간 ${act.activity_page_time || fmtDuration(act.duration_sec)}<br>
+        평균/최고 SOG: ${avgSog} / ${maxSog} · 수온: ${avgTemp}<br>
+        최원거리: <b>${far.distance_nm} NM</b> · ${far.bearing_deg_true}°T<br>
+        저속 체류: ${Math.round(act.low_speed_total_min)}분 (${act.low_speed_spots.length}개 구간)
+        <div class="popup-actions">
+          <a target="_blank" href="https://maps.google.com/?q=${far.lat},${far.lon}">최원거리 지도</a>
+          <a target="_blank" href="https://connect.garmin.com/modern/activity/${act.activity_id}">Garmin 원본</a>
+        </div>
+      </div>`;
+    }
+
+    function buildSpotPopup(sp, idx) {
+      const coord = `${sp.lat.toFixed(5)}, ${sp.lon.toFixed(5)}`;
+      const btnId = `cp-${idx}`;
+      return `<div class="popup-box">
+        <strong>📍 스팟 #${idx + 1}${sp.visit_count > 1 ? ` (단골 ${sp.visit_count}회)` : ""}</strong><br>
+        좌표: <b>${coord}</b><br>
+        항구 기준: <b>${sp.distance_from_moss_landing_nm} NM · ${sp.bearing_from_moss_landing_deg_true}°T</b><br>
+        편도 ETA: <b>약 ${etaText(sp.distance_from_moss_landing_nm)}</b> (현재 순항 설정)<br>
+        누적 체류: <b>${Math.round(sp.low_speed_min_total)}분</b><br>
+        방문일: ${sp.dates.join(", ")}
+        <div class="popup-actions">
+          <button id="${btnId}" onclick="copySpotCoord('${coord}','${btnId}')">좌표 복사</button>
+          <a target="_blank" href="https://maps.google.com/?q=${sp.lat},${sp.lon}">Google 지도</a>
+        </div>
+      </div>`;
+    }
+
+    function fitAll() {
+      const group = L.featureGroup([...trackLayers.values(), harborMarker]);
+      if (group.getLayers().length > 0) {
+        map.fitBounds(group.getBounds().pad(0.08));
+      }
+    }
+
+    async function init() {
+      const [sumRes, trkRes] = await Promise.all([
+        fetch("data/summary.json"),
+        fetch("data/tracks_simplified.json")
+      ]);
+      summaryData = await sumRes.json();
+      const tracksJson = await trkRes.json();
+
+      const totalNm = summaryData.activities.reduce((acc, a) => acc + (a.distance_nm.activity_page || 0), 0);
+      document.getElementById("statTrips").textContent = summaryData.activity_count;
+      document.getElementById("statNm").textContent = totalNm.toFixed(1);
+      document.getElementById("statHours").textContent = `${(summaryData.total_low_speed_min / 60).toFixed(1)}h`;
+
+      const actMap = new Map(summaryData.activities.map(a => [a.activity_id, a]));
+      const tracksList = document.getElementById("tracksList");
+
+      tracksJson.tracks.forEach((tr, i) => {
+        const color = PALETTE[i % PALETTE.length];
+        const act = actMap.get(tr.activity_id);
+        const line = L.polyline(tr.track, {
+          color,
+          weight: 3.5,
+          opacity: 0.85
+        }).bindPopup(act ? buildTrackPopup(act, color) : tr.title);
+        line.addTo(tracksOverlay);
+        trackLayers.set(tr.activity_id, line);
+
+        const item = document.createElement("div");
+        item.className = "item";
+        const nm = act ? (act.distance_nm.activity_page ?? act.distance_nm.gpx_calculated) : tr.distance_nm_activity_page;
+        const far = act?.farthest_point_from_moss_landing;
+        item.innerHTML = `
+          <div class="item-top">
+            <input type="checkbox" checked data-id="${tr.activity_id}">
+            <span class="swatch" style="background:${color}"></span>
+            <span class="item-title">${tr.date}</span>
+            <span class="badge">${nm} NM</span>
+          </div>
+          <div class="item-meta">
+            ${tr.title} · ${act?.activity_page_time || fmtDuration(tr.duration_sec)}<br>
+            ${far ? `최원거리 ${far.distance_nm} NM (${far.bearing_deg_true}°T) · ` : ""}저속 ${Math.round(act?.low_speed_total_min || 0)}분
+          </div>
+        `;
+        const cb = item.querySelector("input");
+        cb.addEventListener("click", (e) => {
+          e.stopPropagation();
+          if (cb.checked) line.addTo(tracksOverlay);
+          else tracksOverlay.removeLayer(line);
+        });
+        item.addEventListener("click", () => {
+          if (!cb.checked) { cb.checked = true; line.addTo(tracksOverlay); }
+          map.fitBounds(line.getBounds().pad(0.15));
+          line.openPopup();
+          document.getElementById("sidebar").classList.remove("open");
+        });
+        tracksList.appendChild(item);
+      });
+
+      const spotsList = document.getElementById("spotsList");
+      summaryData.season_spot_clusters.forEach((sp, idx) => {
+        const radius = Math.max(6, Math.min(20, 5 + Math.sqrt(sp.low_speed_min_total) * 0.6));
+        const fill = sp.visit_count >= 3 ? "#d9480f" : (sp.visit_count === 2 ? "#f08c00" : "#0b6e99");
+        const m = L.circleMarker([sp.lat, sp.lon], {
+          radius,
+          color: "#fff",
+          weight: 2,
+          fillColor: fill,
+          fillOpacity: 0.85
+        }).bindPopup(() => buildSpotPopup(sp, idx));
+        m.addTo(spotsOverlay);
+        spotMarkers.push(m);
+
+        const el = document.createElement("div");
+        el.className = "item";
+        el.innerHTML = `
+          <div class="item-top">
+            <span class="swatch" style="background:${fill}"></span>
+            <span class="item-title">#${idx + 1} · ${sp.distance_from_moss_landing_nm} NM (${sp.bearing_from_moss_landing_deg_true}°T)</span>
+            <span class="badge ${sp.visit_count >= 2 ? "badge-hot" : ""}">${sp.visit_count}회</span>
+          </div>
+          <div class="item-meta no-pad">
+            누적 <b>${Math.round(sp.low_speed_min_total)}분</b> · ${sp.lat.toFixed(5)}, ${sp.lon.toFixed(5)}<br>
+            ${sp.dates.join(", ")}
+          </div>
+        `;
+        el.addEventListener("click", () => {
+          map.setView([sp.lat, sp.lon], 12);
+          m.openPopup();
+          document.getElementById("sidebar").classList.remove("open");
+        });
+        spotsList.appendChild(el);
+      });
+
+      fitAll();
+    }
+
+    document.querySelectorAll(".tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        const tab = btn.dataset.tab;
+        document.getElementById("tracksList").classList.toggle("hidden", tab !== "tracks");
+        document.getElementById("spotsList").classList.toggle("hidden", tab !== "spots");
+      });
+    });
+
+    document.getElementById("allOnBtn").addEventListener("click", () => {
+      document.querySelectorAll("#tracksList input[type=checkbox]").forEach(cb => {
+        cb.checked = true;
+        const l = trackLayers.get(Number(cb.dataset.id));
+        if (l) l.addTo(tracksOverlay);
+      });
+    });
+    document.getElementById("allOffBtn").addEventListener("click", () => {
+      document.querySelectorAll("#tracksList input[type=checkbox]").forEach(cb => {
+        cb.checked = false;
+        const l = trackLayers.get(Number(cb.dataset.id));
+        if (l) tracksOverlay.removeLayer(l);
+      });
+    });
+    document.getElementById("fitAllBtn").addEventListener("click", fitAll);
+    document.getElementById("mobileToggle").addEventListener("click", () => {
+      document.getElementById("sidebar").classList.toggle("open");
+    });
+
+    document.getElementById("gpxFile").addEventListener("change", async (e) => {
+      const file = e.target.files?.[0];
+      if (!file) return;
+      const xmlText = await file.text();
+      const doc = new DOMParser().parseFromString(xmlText, "application/xml");
+      const pts = [...doc.querySelectorAll("trkpt, rtept")].map(el => [
+        parseFloat(el.getAttribute("lat")),
+        parseFloat(el.getAttribute("lon"))
+      ]).filter(([a, b]) => Number.isFinite(a) && Number.isFinite(b));
+      if (pts.length < 2) return;
+      let dist = 0;
+      for (let i = 1; i < pts.length; i++) dist += haversineNm(pts[i - 1][0], pts[i - 1][1], pts[i][0], pts[i][1]);
+      const line = L.polyline(pts, { color: "#111827", weight: 4, dashArray: "6 5" })
+        .bindPopup(`<div class="popup-box"><strong>📂 ${file.name}</strong><br>포인트 ${pts.length}개 · 거리 약 <b>${dist.toFixed(2)} NM</b></div>`)
+        .addTo(importedOverlay);
+      map.fitBounds(line.getBounds().pad(0.15));
+      line.openPopup();
+      e.target.value = "";
+    });
+
+    init().catch(err => console.error(err));
+  </script>
+</body>
+</html>
