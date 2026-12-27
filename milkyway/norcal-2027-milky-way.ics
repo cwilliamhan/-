@@ -26,7 +26,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:norcal-milkyway-2027-01@williamhan
-DTSTAMP:20261227T165059Z
+DTSTAMP:20261227T165541Z
 DTSTART;TZID=America/Los_Angeles:20270216T042000
 DTEND;TZID=America/Los_Angeles:20270216T054000
 SUMMARY:🌌 은하수 (낮은 아치) · 달 72% [시즌 오픈·새벽
@@ -41,7 +41,8 @@ DESCRIPTION:[시즌 오픈·새벽 낮은 아치] 북가주 은하수
   최고 16° (05:40) → 16°\n• 달 밝기(자정): 72.0% | ※ 2월
   말은 코어가 낮아 박명 직전 낮은 아치 촬영용입니다
  .\n• 기준 위치: Fremont Peak SP (36.76°N\, 121.50°W) — 산호
- 세·베이 에어리어 남부 동일
+ 세·베이 에어리어 남부 동일\n• 촬영 동행은 William 
+ 에게 문의하세요.
 BEGIN:VALARM
 TRIGGER:-PT6H
 ACTION:DISPLAY
@@ -51,7 +52,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:norcal-milkyway-2027-02@williamhan
-DTSTAMP:20261227T165059Z
+DTSTAMP:20261227T165541Z
 DTSTART;TZID=America/Los_Angeles:20270314T042000
 DTEND;TZID=America/Los_Angeles:20270314T055000
 SUMMARY:🌌 은하수 (낮은 아치→아치/사선) · 달 35% [주
@@ -66,7 +67,8 @@ DESCRIPTION:[주말 캠핑 추천] 북가주 은하수 코어 최적 촬
  도: 11° → 최고 20° (05:50) → 20°\n• 달 밝기(자정): 35.
  0% | ※ 촬영 시간 동안 달이 지평선 아래(월몰/신월)라
   매우 어둡습니다.\n• 기준 위치: Fremont Peak SP (36.76°N\
- , 121.50°W) — 산호세·베이 에어리어 남부 동일
+ , 121.50°W) — 산호세·베이 에어리어 남부 동일\n• 촬
+ 영 동행은 William 에게 문의하세요.
 BEGIN:VALARM
 TRIGGER:-PT6H
 ACTION:DISPLAY
@@ -76,7 +78,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:norcal-milkyway-2027-03@williamhan
-DTSTAMP:20261227T165059Z
+DTSTAMP:20261227T165541Z
 DTSTART;TZID=America/Los_Angeles:20270315T041000
 DTEND;TZID=America/Los_Angeles:20270315T055000
 SUMMARY:🌌 은하수 (낮은 아치→아치/사선) · 달 46% [이
@@ -91,7 +93,8 @@ DESCRIPTION:[이달의 베스트] 북가주 은하수 코어 최적 촬
  도: 10° → 최고 21° (05:50) → 21°\n• 달 밝기(자정): 45.
  5% | ※ 촬영 시간 동안 달이 지평선 아래(월몰/신월)라
   매우 어둡습니다.\n• 기준 위치: Fremont Peak SP (36.76°N\
- , 121.50°W) — 산호세·베이 에어리어 남부 동일
+ , 121.50°W) — 산호세·베이 에어리어 남부 동일\n• 촬
+ 영 동행은 William 에게 문의하세요.
 BEGIN:VALARM
 TRIGGER:-PT6H
 ACTION:DISPLAY
@@ -101,7 +104,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:norcal-milkyway-2027-04@williamhan
-DTSTAMP:20261227T165059Z
+DTSTAMP:20261227T165541Z
 DTSTART;TZID=America/Los_Angeles:20270410T023000
 DTEND;TZID=America/Los_Angeles:20270410T050000
 SUMMARY:🌌 은하수 (낮은 아치→아치/사선) · 달 13% [신
@@ -116,7 +119,8 @@ DESCRIPTION:[신월 주말] 북가주 은하수 코어 최적 촬영 시
   → 최고 24° (05:00) → 24°\n• 달 밝기(자정): 12.9% | ※ 
  촬영 시간 동안 달이 지평선 아래(월몰/신월)라 매우 
  어둡습니다.\n• 기준 위치: Fremont Peak SP (36.76°N\, 121.50
- °W) — 산호세·베이 에어리어 남부 동일
+ °W) — 산호세·베이 에어리어 남부 동일\n• 촬영 동
+ 행은 William 에게 문의하세요.
 BEGIN:VALARM
 TRIGGER:-PT6H
 ACTION:DISPLAY
@@ -126,7 +130,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:norcal-milkyway-2027-05@williamhan
-DTSTAMP:20261227T165059Z
+DTSTAMP:20261227T165541Z
 DTSTART;TZID=America/Los_Angeles:20270411T023000
 DTEND;TZID=America/Los_Angeles:20270411T050000
 SUMMARY:🌌 은하수 (낮은 아치→아치/사선) · 달 21% [주
@@ -141,7 +145,8 @@ DESCRIPTION:[주말 캠핑 추천] 북가주 은하수 코어 최적 촬
  최고 24° (05:00) → 24°\n• 달 밝기(자정): 21.4% | ※ 촬
  영 시간 동안 달이 지평선 아래(월몰/신월)라 매우 어
  둡습니다.\n• 기준 위치: Fremont Peak SP (36.76°N\, 121.50°W
- ) — 산호세·베이 에어리어 남부 동일
+ ) — 산호세·베이 에어리어 남부 동일\n• 촬영 동행
+ 은 William 에게 문의하세요.
 BEGIN:VALARM
 TRIGGER:-PT6H
 ACTION:DISPLAY
@@ -151,7 +156,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:norcal-milkyway-2027-06@williamhan
-DTSTAMP:20261227T165059Z
+DTSTAMP:20261227T165541Z
 DTSTART;TZID=America/Los_Angeles:20270412T022000
 DTEND;TZID=America/Los_Angeles:20270412T050000
 SUMMARY:🌌 은하수 (낮은 아치→가파른 사선) · 달 31% [
@@ -166,7 +171,8 @@ DESCRIPTION:[이달의 베스트] 북가주 은하수 코어 최적 촬
  → 최고 24° (05:00) → 24°\n• 달 밝기(자정): 31.4% | ※ 
  촬영 시간 동안 달이 지평선 아래(월몰/신월)라 매우 
  어둡습니다.\n• 기준 위치: Fremont Peak SP (36.76°N\, 121.50
- °W) — 산호세·베이 에어리어 남부 동일
+ °W) — 산호세·베이 에어리어 남부 동일\n• 촬영 동
+ 행은 William 에게 문의하세요.
 BEGIN:VALARM
 TRIGGER:-PT6H
 ACTION:DISPLAY
@@ -176,7 +182,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:norcal-milkyway-2027-07@williamhan
-DTSTAMP:20261227T165059Z
+DTSTAMP:20261227T165541Z
 DTSTART;TZID=America/Los_Angeles:20270508T004000
 DTEND;TZID=America/Los_Angeles:20270508T042000
 SUMMARY:🌌 은하수 (낮은 아치→가파른 사선) · 달 5% [주
@@ -191,7 +197,8 @@ DESCRIPTION:[주말 캠핑 추천] 북가주 은하수 코어 최적 촬
  → 최고 24° (03:50) → 24°\n• 달 밝기(자정): 4.6% | ※ 
  촬영 시간 동안 달이 지평선 아래(월몰/신월)라 매우 
  어둡습니다.\n• 기준 위치: Fremont Peak SP (36.76°N\, 121.50
- °W) — 산호세·베이 에어리어 남부 동일
+ °W) — 산호세·베이 에어리어 남부 동일\n• 촬영 동
+ 행은 William 에게 문의하세요.
 BEGIN:VALARM
 TRIGGER:-PT6H
 ACTION:DISPLAY
@@ -201,7 +208,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:norcal-milkyway-2027-08@williamhan
-DTSTAMP:20261227T165059Z
+DTSTAMP:20261227T165541Z
 DTSTART;TZID=America/Los_Angeles:20270509T004000
 DTEND;TZID=America/Los_Angeles:20270509T042000
 SUMMARY:🌌 은하수 (낮은 아치→가파른 사선) · 달 11% [
@@ -216,7 +223,8 @@ DESCRIPTION:[신월 주말] 북가주 은하수 코어 최적 촬영 시
  고 24° (03:50) → 24°\n• 달 밝기(자정): 10.6% | ※ 촬영 
  시간 동안 달이 지평선 아래(월몰/신월)라 매우 어둡
  습니다.\n• 기준 위치: Fremont Peak SP (36.76°N\, 121.50°W) 
- — 산호세·베이 에어리어 남부 동일
+ — 산호세·베이 에어리어 남부 동일\n• 촬영 동행은 
+ William 에게 문의하세요.
 BEGIN:VALARM
 TRIGGER:-PT6H
 ACTION:DISPLAY
@@ -226,7 +234,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:norcal-milkyway-2027-09@williamhan
-DTSTAMP:20261227T165059Z
+DTSTAMP:20261227T165541Z
 DTSTART;TZID=America/Los_Angeles:20270510T003000
 DTEND;TZID=America/Los_Angeles:20270510T042000
 SUMMARY:🌌 은하수 (낮은 아치→가파른 사선) · 달 19% [
@@ -241,7 +249,8 @@ DESCRIPTION:[이달의 베스트] 북가주 은하수 코어 최적 촬
  10° → 최고 24° (03:40) → 24°\n• 달 밝기(자정): 18.9% | 
  ※ 촬영 시간 동안 달이 지평선 아래(월몰/신월)라 매
  우 어둡습니다.\n• 기준 위치: Fremont Peak SP (36.76°N\, 12
- 1.50°W) — 산호세·베이 에어리어 남부 동일
+ 1.50°W) — 산호세·베이 에어리어 남부 동일\n• 촬영 
+ 동행은 William 에게 문의하세요.
 BEGIN:VALARM
 TRIGGER:-PT6H
 ACTION:DISPLAY
@@ -251,7 +260,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:norcal-milkyway-2027-10@williamhan
-DTSTAMP:20261227T165059Z
+DTSTAMP:20261227T165541Z
 DTSTART;TZID=America/Los_Angeles:20270603T225000
 DTEND;TZID=America/Los_Angeles:20270604T035000
 SUMMARY:🌌 은하수 (낮은 아치→가파른 사선) · 달 1% [이
@@ -266,7 +275,8 @@ DESCRIPTION:[이달의 베스트] 북가주 은하수 코어 최적 촬
  10° → 최고 24° (02:00) → 20°\n• 달 밝기(자정): 0.6% | 
  ※ 촬영 시간 동안 달이 지평선 아래(월몰/신월)라 매
  우 어둡습니다.\n• 기준 위치: Fremont Peak SP (36.76°N\, 12
- 1.50°W) — 산호세·베이 에어리어 남부 동일
+ 1.50°W) — 산호세·베이 에어리어 남부 동일\n• 촬영 
+ 동행은 William 에게 문의하세요.
 BEGIN:VALARM
 TRIGGER:-PT6H
 ACTION:DISPLAY
@@ -276,7 +286,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:norcal-milkyway-2027-11@williamhan
-DTSTAMP:20261227T165059Z
+DTSTAMP:20261227T165541Z
 DTSTART;TZID=America/Los_Angeles:20270604T225000
 DTEND;TZID=America/Los_Angeles:20270605T035000
 SUMMARY:🌌 은하수 (낮은 아치→가파른 사선) · 달 0% [주
@@ -291,7 +301,8 @@ DESCRIPTION:[주말 캠핑 추천] 북가주 은하수 코어 최적 촬
  11° → 최고 24° (02:00) → 19°\n• 달 밝기(자정): 0.4% | 
  ※ 촬영 시간 동안 달이 지평선 아래(월몰/신월)라 매
  우 어둡습니다.\n• 기준 위치: Fremont Peak SP (36.76°N\, 12
- 1.50°W) — 산호세·베이 에어리어 남부 동일
+ 1.50°W) — 산호세·베이 에어리어 남부 동일\n• 촬영 
+ 동행은 William 에게 문의하세요.
 BEGIN:VALARM
 TRIGGER:-PT6H
 ACTION:DISPLAY
@@ -301,7 +312,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:norcal-milkyway-2027-12@williamhan
-DTSTAMP:20261227T165059Z
+DTSTAMP:20261227T165541Z
 DTSTART;TZID=America/Los_Angeles:20270605T225000
 DTEND;TZID=America/Los_Angeles:20270606T035000
 SUMMARY:🌌 은하수 (낮은 아치→가파른 사선) · 달 3% [신
@@ -316,7 +327,8 @@ DESCRIPTION:[신월 주말] 북가주 은하수 코어 최적 촬영 시
  → 최고 24° (02:00) → 19°\n• 달 밝기(자정): 3.2% | ※ 
  촬영 시간 동안 달이 지평선 아래(월몰/신월)라 매우 
  어둡습니다.\n• 기준 위치: Fremont Peak SP (36.76°N\, 121.50
- °W) — 산호세·베이 에어리어 남부 동일
+ °W) — 산호세·베이 에어리어 남부 동일\n• 촬영 동
+ 행은 William 에게 문의하세요.
 BEGIN:VALARM
 TRIGGER:-PT6H
 ACTION:DISPLAY
@@ -326,7 +338,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:norcal-milkyway-2027-13@williamhan
-DTSTAMP:20261227T165059Z
+DTSTAMP:20261227T165541Z
 DTSTART;TZID=America/Los_Angeles:20270701T222000
 DTEND;TZID=America/Los_Angeles:20270702T032000
 SUMMARY:🌌 은하수 (아치/사선→가파른 사선) · 달 5% [이
@@ -341,7 +353,8 @@ DESCRIPTION:[이달의 베스트] 북가주 은하수 코어 최적 촬
  9° → 최고 24° (00:10) → 11°\n• 달 밝기(자정): 5.1% | 
  ※ 촬영 시간 동안 달이 지평선 아래(월몰/신월)라 매
  우 어둡습니다.\n• 기준 위치: Fremont Peak SP (36.76°N\, 12
- 1.50°W) — 산호세·베이 에어리어 남부 동일
+ 1.50°W) — 산호세·베이 에어리어 남부 동일\n• 촬영 
+ 동행은 William 에게 문의하세요.
 BEGIN:VALARM
 TRIGGER:-PT6H
 ACTION:DISPLAY
@@ -351,7 +364,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:norcal-milkyway-2027-14@williamhan
-DTSTAMP:20261227T165059Z
+DTSTAMP:20261227T165541Z
 DTSTART;TZID=America/Los_Angeles:20270702T222000
 DTEND;TZID=America/Los_Angeles:20270703T032000
 SUMMARY:🌌 은하수 (아치/사선→가파른 사선) · 달 1% [주
@@ -366,7 +379,8 @@ DESCRIPTION:[주말 캠핑 추천] 북가주 은하수 코어 최적 촬
  9° → 최고 24° (00:10) → 10°\n• 달 밝기(자정): 1.1% | 
  ※ 촬영 시간 동안 달이 지평선 아래(월몰/신월)라 매
  우 어둡습니다.\n• 기준 위치: Fremont Peak SP (36.76°N\, 12
- 1.50°W) — 산호세·베이 에어리어 남부 동일
+ 1.50°W) — 산호세·베이 에어리어 남부 동일\n• 촬영 
+ 동행은 William 에게 문의하세요.
 BEGIN:VALARM
 TRIGGER:-PT6H
 ACTION:DISPLAY
@@ -376,7 +390,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:norcal-milkyway-2027-15@williamhan
-DTSTAMP:20261227T165059Z
+DTSTAMP:20261227T165541Z
 DTSTART;TZID=America/Los_Angeles:20270703T222000
 DTEND;TZID=America/Los_Angeles:20270704T031000
 SUMMARY:🌌 은하수 (아치/사선→가파른 사선) · 달 0% [신
@@ -391,7 +405,8 @@ DESCRIPTION:[신월 주말] 북가주 은하수 코어 최적 촬영 시
  → 최고 24° (00:10) → 11°\n• 달 밝기(자정): 0.1% | ※ 
  촬영 시간 동안 달이 지평선 아래(월몰/신월)라 매우 
  어둡습니다.\n• 기준 위치: Fremont Peak SP (36.76°N\, 121.50
- °W) — 산호세·베이 에어리어 남부 동일
+ °W) — 산호세·베이 에어리어 남부 동일\n• 촬영 동
+ 행은 William 에게 문의하세요.
 BEGIN:VALARM
 TRIGGER:-PT6H
 ACTION:DISPLAY
@@ -401,7 +416,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:norcal-milkyway-2027-16@williamhan
-DTSTAMP:20261227T165059Z
+DTSTAMP:20261227T165541Z
 DTSTART;TZID=America/Los_Angeles:20270801T220000
 DTEND;TZID=America/Los_Angeles:20270802T012000
 SUMMARY:🌌 은하수 (가파른 사선) · 달 0% [이달의 베스트
@@ -416,7 +431,8 @@ DESCRIPTION:[이달의 베스트] 북가주 은하수 코어 최적 촬
  :10) → 11°\n• 달 밝기(자정): 0.0% | ※ 촬영 시간 동안 
  달이 지평선 아래(월몰/신월)라 매우 어둡습니다.\n• 
  기준 위치: Fremont Peak SP (36.76°N\, 121.50°W) — 산호세·
- 베이 에어리어 남부 동일
+ 베이 에어리어 남부 동일\n• 촬영 동행은 William 에게 
+ 문의하세요.
 BEGIN:VALARM
 TRIGGER:-PT6H
 ACTION:DISPLAY
@@ -426,7 +442,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:norcal-milkyway-2027-17@williamhan
-DTSTAMP:20261227T165059Z
+DTSTAMP:20261227T165541Z
 DTSTART;TZID=America/Los_Angeles:20270827T212000
 DTEND;TZID=America/Los_Angeles:20270827T234000
 SUMMARY:🌌 은하수 (수직) · 달 17% [주말 캠핑 추천]
@@ -440,7 +456,8 @@ DESCRIPTION:[주말 캠핑 추천] 북가주 은하수 코어 최적 촬
  1:20) → 10°\n• 달 밝기(자정): 16.7% | ※ 촬영 시간 동
  안 달이 지평선 아래(월몰/신월)라 매우 어둡습니다.\n
  • 기준 위치: Fremont Peak SP (36.76°N\, 121.50°W) — 산호세
- ·베이 에어리어 남부 동일
+ ·베이 에어리어 남부 동일\n• 촬영 동행은 William 에
+ 게 문의하세요.
 BEGIN:VALARM
 TRIGGER:-PT6H
 ACTION:DISPLAY
@@ -450,7 +467,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:norcal-milkyway-2027-18@williamhan
-DTSTAMP:20261227T165059Z
+DTSTAMP:20261227T165541Z
 DTSTART;TZID=America/Los_Angeles:20270901T211000
 DTEND;TZID=America/Los_Angeles:20270901T232000
 SUMMARY:🌌 은하수 (수직) · 달 4% [이달의 베스트]
@@ -464,7 +481,8 @@ DESCRIPTION:[이달의 베스트] 북가주 은하수 코어 최적 촬
  1:10) → 10°\n• 달 밝기(자정): 3.6% | ※ 촬영 시간 동안
   달이 지평선 아래(월몰/신월)라 매우 어둡습니다.\n•
   기준 위치: Fremont Peak SP (36.76°N\, 121.50°W) — 산호세·
- 베이 에어리어 남부 동일
+ 베이 에어리어 남부 동일\n• 촬영 동행은 William 에게 
+ 문의하세요.
 BEGIN:VALARM
 TRIGGER:-PT6H
 ACTION:DISPLAY
@@ -474,7 +492,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:norcal-milkyway-2027-19@williamhan
-DTSTAMP:20261227T165059Z
+DTSTAMP:20261227T165541Z
 DTSTART;TZID=America/Los_Angeles:20270903T212000
 DTEND;TZID=America/Los_Angeles:20270903T231000
 SUMMARY:🌌 은하수 (수직) · 달 17% [주말 캠핑 추천]
@@ -488,7 +506,8 @@ DESCRIPTION:[주말 캠핑 추천] 북가주 은하수 코어 최적 촬
  1:20) → 11°\n• 달 밝기(자정): 16.7% | ※ 촬영 시간 동
  안 달이 지평선 아래(월몰/신월)라 매우 어둡습니다.\n
  • 기준 위치: Fremont Peak SP (36.76°N\, 121.50°W) — 산호세
- ·베이 에어리어 남부 동일
+ ·베이 에어리어 남부 동일\n• 촬영 동행은 William 에
+ 게 문의하세요.
 BEGIN:VALARM
 TRIGGER:-PT6H
 ACTION:DISPLAY
@@ -498,7 +517,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:norcal-milkyway-2027-20@williamhan
-DTSTAMP:20261227T165059Z
+DTSTAMP:20261227T165541Z
 DTSTART;TZID=America/Los_Angeles:20271001T202000
 DTEND;TZID=America/Los_Angeles:20271001T212000
 SUMMARY:🌌 은하수 (수직) · 달 6% [이달의 베스트·주말]
@@ -512,7 +531,8 @@ DESCRIPTION:[이달의 베스트·주말] 북가주 은하수 코어 최
  :20) → 11°\n• 달 밝기(자정): 6.4% | ※ 촬영 시간 동안 
  달이 지평선 아래(월몰/신월)라 매우 어둡습니다.\n• 
  기준 위치: Fremont Peak SP (36.76°N\, 121.50°W) — 산호세·
- 베이 에어리어 남부 동일
+ 베이 에어리어 남부 동일\n• 촬영 동행은 William 에게 
+ 문의하세요.
 BEGIN:VALARM
 TRIGGER:-PT6H
 ACTION:DISPLAY
