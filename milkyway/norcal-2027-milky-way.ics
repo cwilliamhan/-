@@ -1,0 +1,523 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//William Han//NorCal 2027 Milky Way Calendar//KO
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:북가주 2027 은하수 달력
+X-WR-TIMEZONE:America/Los_Angeles
+X-WR-CALDESC:산호세·프리몬트 피크(36.76°N, 121.50°W) 기준 2027년 은하수 코어 최적 촬영 시간·방위각·고도·기울기(아치/사선/수직)·달 위상
+BEGIN:VTIMEZONE
+TZID:America/Los_Angeles
+X-LIC-LOCATION:America/Los_Angeles
+BEGIN:DAYLIGHT
+TZOFFSETFROM:-0800
+TZOFFSETTO:-0700
+TZNAME:PDT
+DTSTART:19700308T020000
+RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU
+END:DAYLIGHT
+BEGIN:STANDARD
+TZOFFSETFROM:-0700
+TZOFFSETTO:-0800
+TZNAME:PST
+DTSTART:19701101T020000
+RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:norcal-milkyway-2027-01@williamhan
+DTSTAMP:20261227T165059Z
+DTSTART;TZID=America/Los_Angeles:20270216T042000
+DTEND;TZID=America/Los_Angeles:20270216T054000
+SUMMARY:🌌 은하수 (낮은 아치) · 달 72% [시즌 오픈·새벽
+  낮은 아치]
+LOCATION:Fremont Peak State Park\, 10700 San Juan Canyon Rd\, San Juan B
+ autista\, CA 95045
+DESCRIPTION:[시즌 오픈·새벽 낮은 아치] 북가주 은하수 
+ 코어 최적 촬영 시간 (90분)\n• 시간: 2027-02-16(화) 04:20 
+ ~ 05:40 (PST)\n• 은하수 모양/기울기: 낮은 아치 (지평선
+  대비 17° → 32°)\n• 코어 방위각(각도): 남동 126° → 
+ 정점 남동 141° → 종료 남동 141°\n• 코어 고도: 5° →
+  최고 16° (05:40) → 16°\n• 달 밝기(자정): 72.0% | ※ 2월
+  말은 코어가 낮아 박명 직전 낮은 아치 촬영용입니다
+ .\n• 기준 위치: Fremont Peak SP (36.76°N\, 121.50°W) — 산호
+ 세·베이 에어리어 남부 동일
+BEGIN:VALARM
+TRIGGER:-PT6H
+ACTION:DISPLAY
+DESCRIPTION:오늘 밤 은하수 촬영! 날씨·구름 예보를 확인
+ 하세요.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norcal-milkyway-2027-02@williamhan
+DTSTAMP:20261227T165059Z
+DTSTART;TZID=America/Los_Angeles:20270314T042000
+DTEND;TZID=America/Los_Angeles:20270314T055000
+SUMMARY:🌌 은하수 (낮은 아치→아치/사선) · 달 35% [주
+ 말 캠핑 추천]
+LOCATION:Fremont Peak State Park\, 10700 San Juan Canyon Rd\, San Juan B
+ autista\, CA 95045
+DESCRIPTION:[주말 캠핑 추천] 북가주 은하수 코어 최적 촬
+ 영 시간 (100분)\n• 시간: 2027-03-14(일) 04:20 ~ 05:50 (PDT)\n
+ • 은하수 모양/기울기: 낮은 아치→아치/사선 (지평
+ 선 대비 25° → 43°)\n• 코어 방위각(각도): 남동 133° 
+ → 정점 남남동 153° → 종료 남남동 153°\n• 코어 고
+ 도: 11° → 최고 20° (05:50) → 20°\n• 달 밝기(자정): 35.
+ 0% | ※ 촬영 시간 동안 달이 지평선 아래(월몰/신월)라
+  매우 어둡습니다.\n• 기준 위치: Fremont Peak SP (36.76°N\
+ , 121.50°W) — 산호세·베이 에어리어 남부 동일
+BEGIN:VALARM
+TRIGGER:-PT6H
+ACTION:DISPLAY
+DESCRIPTION:오늘 밤 은하수 촬영! 날씨·구름 예보를 확인
+ 하세요.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norcal-milkyway-2027-03@williamhan
+DTSTAMP:20261227T165059Z
+DTSTART;TZID=America/Los_Angeles:20270315T041000
+DTEND;TZID=America/Los_Angeles:20270315T055000
+SUMMARY:🌌 은하수 (낮은 아치→아치/사선) · 달 46% [이
+ 달의 베스트]
+LOCATION:Fremont Peak State Park\, 10700 San Juan Canyon Rd\, San Juan B
+ autista\, CA 95045
+DESCRIPTION:[이달의 베스트] 북가주 은하수 코어 최적 촬
+ 영 시간 (110분)\n• 시간: 2027-03-15(월) 04:10 ~ 05:50 (PDT)\n
+ • 은하수 모양/기울기: 낮은 아치→아치/사선 (지평
+ 선 대비 24° → 44°)\n• 코어 방위각(각도): 남동 132° 
+ → 정점 남남동 154° → 종료 남남동 154°\n• 코어 고
+ 도: 10° → 최고 21° (05:50) → 21°\n• 달 밝기(자정): 45.
+ 5% | ※ 촬영 시간 동안 달이 지평선 아래(월몰/신월)라
+  매우 어둡습니다.\n• 기준 위치: Fremont Peak SP (36.76°N\
+ , 121.50°W) — 산호세·베이 에어리어 남부 동일
+BEGIN:VALARM
+TRIGGER:-PT6H
+ACTION:DISPLAY
+DESCRIPTION:오늘 밤 은하수 촬영! 날씨·구름 예보를 확인
+ 하세요.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norcal-milkyway-2027-04@williamhan
+DTSTAMP:20261227T165059Z
+DTSTART;TZID=America/Los_Angeles:20270410T023000
+DTEND;TZID=America/Los_Angeles:20270410T050000
+SUMMARY:🌌 은하수 (낮은 아치→아치/사선) · 달 13% [신
+ 월 주말]
+LOCATION:Fremont Peak State Park\, 10700 San Juan Canyon Rd\, San Juan B
+ autista\, CA 95045
+DESCRIPTION:[신월 주말] 북가주 은하수 코어 최적 촬영 시
+ 간 (160분)\n• 시간: 2027-04-10(토) 02:30 ~ 05:00 (PDT)\n• 은
+ 하수 모양/기울기: 낮은 아치→아치/사선 (지평선 대
+ 비 24° → 54°)\n• 코어 방위각(각도): 남동 133° → 정
+ 점 남남동 168° → 종료 남남동 168°\n• 코어 고도: 11°
+  → 최고 24° (05:00) → 24°\n• 달 밝기(자정): 12.9% | ※ 
+ 촬영 시간 동안 달이 지평선 아래(월몰/신월)라 매우 
+ 어둡습니다.\n• 기준 위치: Fremont Peak SP (36.76°N\, 121.50
+ °W) — 산호세·베이 에어리어 남부 동일
+BEGIN:VALARM
+TRIGGER:-PT6H
+ACTION:DISPLAY
+DESCRIPTION:오늘 밤 은하수 촬영! 날씨·구름 예보를 확인
+ 하세요.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norcal-milkyway-2027-05@williamhan
+DTSTAMP:20261227T165059Z
+DTSTART;TZID=America/Los_Angeles:20270411T023000
+DTEND;TZID=America/Los_Angeles:20270411T050000
+SUMMARY:🌌 은하수 (낮은 아치→아치/사선) · 달 21% [주
+ 말 캠핑 추천]
+LOCATION:Fremont Peak State Park\, 10700 San Juan Canyon Rd\, San Juan B
+ autista\, CA 95045
+DESCRIPTION:[주말 캠핑 추천] 북가주 은하수 코어 최적 촬
+ 영 시간 (160분)\n• 시간: 2027-04-11(일) 02:30 ~ 05:00 (PDT)\n
+ • 은하수 모양/기울기: 낮은 아치→아치/사선 (지평
+ 선 대비 25° → 55°)\n• 코어 방위각(각도): 남동 133° 
+ → 정점 남 169° → 종료 남 169°\n• 코어 고도: 11° → 
+ 최고 24° (05:00) → 24°\n• 달 밝기(자정): 21.4% | ※ 촬
+ 영 시간 동안 달이 지평선 아래(월몰/신월)라 매우 어
+ 둡습니다.\n• 기준 위치: Fremont Peak SP (36.76°N\, 121.50°W
+ ) — 산호세·베이 에어리어 남부 동일
+BEGIN:VALARM
+TRIGGER:-PT6H
+ACTION:DISPLAY
+DESCRIPTION:오늘 밤 은하수 촬영! 날씨·구름 예보를 확인
+ 하세요.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norcal-milkyway-2027-06@williamhan
+DTSTAMP:20261227T165059Z
+DTSTART;TZID=America/Los_Angeles:20270412T022000
+DTEND;TZID=America/Los_Angeles:20270412T050000
+SUMMARY:🌌 은하수 (낮은 아치→가파른 사선) · 달 31% [
+ 이달의 베스트]
+LOCATION:Fremont Peak State Park\, 10700 San Juan Canyon Rd\, San Juan B
+ autista\, CA 95045
+DESCRIPTION:[이달의 베스트] 북가주 은하수 코어 최적 촬
+ 영 시간 (170분)\n• 시간: 2027-04-12(월) 02:20 ~ 05:00 (PDT)\n
+ • 은하수 모양/기울기: 낮은 아치→가파른 사선 (지
+ 평선 대비 24° → 56°)\n• 코어 방위각(각도): 남동 132
+ ° → 정점 남 171° → 종료 남 171°\n• 코어 고도: 10° 
+ → 최고 24° (05:00) → 24°\n• 달 밝기(자정): 31.4% | ※ 
+ 촬영 시간 동안 달이 지평선 아래(월몰/신월)라 매우 
+ 어둡습니다.\n• 기준 위치: Fremont Peak SP (36.76°N\, 121.50
+ °W) — 산호세·베이 에어리어 남부 동일
+BEGIN:VALARM
+TRIGGER:-PT6H
+ACTION:DISPLAY
+DESCRIPTION:오늘 밤 은하수 촬영! 날씨·구름 예보를 확인
+ 하세요.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norcal-milkyway-2027-07@williamhan
+DTSTAMP:20261227T165059Z
+DTSTART;TZID=America/Los_Angeles:20270508T004000
+DTEND;TZID=America/Los_Angeles:20270508T042000
+SUMMARY:🌌 은하수 (낮은 아치→가파른 사선) · 달 5% [주
+ 말 캠핑 추천]
+LOCATION:Fremont Peak State Park\, 10700 San Juan Canyon Rd\, San Juan B
+ autista\, CA 95045
+DESCRIPTION:[주말 캠핑 추천] 북가주 은하수 코어 최적 촬
+ 영 시간 (230분)\n• 시간: 2027-05-08(토) 00:40 ~ 04:20 (PDT)\n
+ • 은하수 모양/기울기: 낮은 아치→가파른 사선 (지
+ 평선 대비 24° → 62°)\n• 코어 방위각(각도): 남동 133
+ ° → 정점 남 180° → 종료 남 189°\n• 코어 고도: 11° 
+ → 최고 24° (03:50) → 24°\n• 달 밝기(자정): 4.6% | ※ 
+ 촬영 시간 동안 달이 지평선 아래(월몰/신월)라 매우 
+ 어둡습니다.\n• 기준 위치: Fremont Peak SP (36.76°N\, 121.50
+ °W) — 산호세·베이 에어리어 남부 동일
+BEGIN:VALARM
+TRIGGER:-PT6H
+ACTION:DISPLAY
+DESCRIPTION:오늘 밤 은하수 촬영! 날씨·구름 예보를 확인
+ 하세요.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norcal-milkyway-2027-08@williamhan
+DTSTAMP:20261227T165059Z
+DTSTART;TZID=America/Los_Angeles:20270509T004000
+DTEND;TZID=America/Los_Angeles:20270509T042000
+SUMMARY:🌌 은하수 (낮은 아치→가파른 사선) · 달 11% [
+ 신월 주말]
+LOCATION:Fremont Peak State Park\, 10700 San Juan Canyon Rd\, San Juan B
+ autista\, CA 95045
+DESCRIPTION:[신월 주말] 북가주 은하수 코어 최적 촬영 시
+ 간 (230분)\n• 시간: 2027-05-09(일) 00:40 ~ 04:20 (PDT)\n• 은
+ 하수 모양/기울기: 낮은 아치→가파른 사선 (지평선 
+ 대비 25° → 63°)\n• 코어 방위각(각도): 남동 133° → 
+ 정점 남 181° → 종료 남 190°\n• 코어 고도: 11° → 최
+ 고 24° (03:50) → 24°\n• 달 밝기(자정): 10.6% | ※ 촬영 
+ 시간 동안 달이 지평선 아래(월몰/신월)라 매우 어둡
+ 습니다.\n• 기준 위치: Fremont Peak SP (36.76°N\, 121.50°W) 
+ — 산호세·베이 에어리어 남부 동일
+BEGIN:VALARM
+TRIGGER:-PT6H
+ACTION:DISPLAY
+DESCRIPTION:오늘 밤 은하수 촬영! 날씨·구름 예보를 확인
+ 하세요.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norcal-milkyway-2027-09@williamhan
+DTSTAMP:20261227T165059Z
+DTSTART;TZID=America/Los_Angeles:20270510T003000
+DTEND;TZID=America/Los_Angeles:20270510T042000
+SUMMARY:🌌 은하수 (낮은 아치→가파른 사선) · 달 19% [
+ 이달의 베스트]
+LOCATION:Fremont Peak State Park\, 10700 San Juan Canyon Rd\, San Juan B
+ autista\, CA 95045
+DESCRIPTION:[이달의 베스트] 북가주 은하수 코어 최적 촬
+ 영 시간 (240분)\n• 시간: 2027-05-10(월) 00:30 ~ 04:20 (PDT)\n
+ • 은하수 모양/기울기: 낮은 아치→가파른 사선 (지
+ 평선 대비 24° → 62°)\n• 코어 방위각(각도): 남동 132
+ ° → 정점 남 180° → 종료 남남서 191°\n• 코어 고도: 
+ 10° → 최고 24° (03:40) → 24°\n• 달 밝기(자정): 18.9% | 
+ ※ 촬영 시간 동안 달이 지평선 아래(월몰/신월)라 매
+ 우 어둡습니다.\n• 기준 위치: Fremont Peak SP (36.76°N\, 12
+ 1.50°W) — 산호세·베이 에어리어 남부 동일
+BEGIN:VALARM
+TRIGGER:-PT6H
+ACTION:DISPLAY
+DESCRIPTION:오늘 밤 은하수 촬영! 날씨·구름 예보를 확인
+ 하세요.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norcal-milkyway-2027-10@williamhan
+DTSTAMP:20261227T165059Z
+DTSTART;TZID=America/Los_Angeles:20270603T225000
+DTEND;TZID=America/Los_Angeles:20270604T035000
+SUMMARY:🌌 은하수 (낮은 아치→가파른 사선) · 달 1% [이
+ 달의 베스트]
+LOCATION:Fremont Peak State Park\, 10700 San Juan Canyon Rd\, San Juan B
+ autista\, CA 95045
+DESCRIPTION:[이달의 베스트] 북가주 은하수 코어 최적 촬
+ 영 시간 (310분)\n• 시간: 2027-06-03(목) 22:50 ~ 03:50 (PDT)\n
+ • 은하수 모양/기울기: 낮은 아치→가파른 사선 (지
+ 평선 대비 23° → 61°)\n• 코어 방위각(각도): 남동 132
+ ° → 정점 남 179° → 종료 남남서 210°\n• 코어 고도: 
+ 10° → 최고 24° (02:00) → 20°\n• 달 밝기(자정): 0.6% | 
+ ※ 촬영 시간 동안 달이 지평선 아래(월몰/신월)라 매
+ 우 어둡습니다.\n• 기준 위치: Fremont Peak SP (36.76°N\, 12
+ 1.50°W) — 산호세·베이 에어리어 남부 동일
+BEGIN:VALARM
+TRIGGER:-PT6H
+ACTION:DISPLAY
+DESCRIPTION:오늘 밤 은하수 촬영! 날씨·구름 예보를 확인
+ 하세요.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norcal-milkyway-2027-11@williamhan
+DTSTAMP:20261227T165059Z
+DTSTART;TZID=America/Los_Angeles:20270604T225000
+DTEND;TZID=America/Los_Angeles:20270605T035000
+SUMMARY:🌌 은하수 (낮은 아치→가파른 사선) · 달 0% [주
+ 말 캠핑 추천]
+LOCATION:Fremont Peak State Park\, 10700 San Juan Canyon Rd\, San Juan B
+ autista\, CA 95045
+DESCRIPTION:[주말 캠핑 추천] 북가주 은하수 코어 최적 촬
+ 영 시간 (310분)\n• 시간: 2027-06-04(금) 22:50 ~ 03:50 (PDT)\n
+ • 은하수 모양/기울기: 낮은 아치→가파른 사선 (지
+ 평선 대비 24° → 62°)\n• 코어 방위각(각도): 남동 133
+ ° → 정점 남 180° → 종료 남남서 211°\n• 코어 고도: 
+ 11° → 최고 24° (02:00) → 19°\n• 달 밝기(자정): 0.4% | 
+ ※ 촬영 시간 동안 달이 지평선 아래(월몰/신월)라 매
+ 우 어둡습니다.\n• 기준 위치: Fremont Peak SP (36.76°N\, 12
+ 1.50°W) — 산호세·베이 에어리어 남부 동일
+BEGIN:VALARM
+TRIGGER:-PT6H
+ACTION:DISPLAY
+DESCRIPTION:오늘 밤 은하수 촬영! 날씨·구름 예보를 확인
+ 하세요.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norcal-milkyway-2027-12@williamhan
+DTSTAMP:20261227T165059Z
+DTSTART;TZID=America/Los_Angeles:20270605T225000
+DTEND;TZID=America/Los_Angeles:20270606T035000
+SUMMARY:🌌 은하수 (낮은 아치→가파른 사선) · 달 3% [신
+ 월 주말]
+LOCATION:Fremont Peak State Park\, 10700 San Juan Canyon Rd\, San Juan B
+ autista\, CA 95045
+DESCRIPTION:[신월 주말] 북가주 은하수 코어 최적 촬영 시
+ 간 (310분)\n• 시간: 2027-06-05(토) 22:50 ~ 03:50 (PDT)\n• 은
+ 하수 모양/기울기: 낮은 아치→가파른 사선 (지평선 
+ 대비 25° → 63°)\n• 코어 방위각(각도): 남동 133° → 
+ 정점 남 181° → 종료 남남서 212°\n• 코어 고도: 11° 
+ → 최고 24° (02:00) → 19°\n• 달 밝기(자정): 3.2% | ※ 
+ 촬영 시간 동안 달이 지평선 아래(월몰/신월)라 매우 
+ 어둡습니다.\n• 기준 위치: Fremont Peak SP (36.76°N\, 121.50
+ °W) — 산호세·베이 에어리어 남부 동일
+BEGIN:VALARM
+TRIGGER:-PT6H
+ACTION:DISPLAY
+DESCRIPTION:오늘 밤 은하수 촬영! 날씨·구름 예보를 확인
+ 하세요.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norcal-milkyway-2027-13@williamhan
+DTSTAMP:20261227T165059Z
+DTSTART;TZID=America/Los_Angeles:20270701T222000
+DTEND;TZID=America/Los_Angeles:20270702T032000
+SUMMARY:🌌 은하수 (아치/사선→가파른 사선) · 달 5% [이
+ 달의 베스트]
+LOCATION:Fremont Peak State Park\, 10700 San Juan Canyon Rd\, San Juan B
+ autista\, CA 95045
+DESCRIPTION:[이달의 베스트] 북가주 은하수 코어 최적 촬
+ 영 시간 (310분)\n• 시간: 2027-07-01(목) 22:20 ~ 03:20 (PDT)\n
+ • 은하수 모양/기울기: 아치/사선→가파른 사선 (지
+ 평선 대비 39° → 61°)\n• 코어 방위각(각도): 남남동 1
+ 49° → 정점 남 179° → 종료 남서 227°\n• 코어 고도: 1
+ 9° → 최고 24° (00:10) → 11°\n• 달 밝기(자정): 5.1% | 
+ ※ 촬영 시간 동안 달이 지평선 아래(월몰/신월)라 매
+ 우 어둡습니다.\n• 기준 위치: Fremont Peak SP (36.76°N\, 12
+ 1.50°W) — 산호세·베이 에어리어 남부 동일
+BEGIN:VALARM
+TRIGGER:-PT6H
+ACTION:DISPLAY
+DESCRIPTION:오늘 밤 은하수 촬영! 날씨·구름 예보를 확인
+ 하세요.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norcal-milkyway-2027-14@williamhan
+DTSTAMP:20261227T165059Z
+DTSTART;TZID=America/Los_Angeles:20270702T222000
+DTEND;TZID=America/Los_Angeles:20270703T032000
+SUMMARY:🌌 은하수 (아치/사선→가파른 사선) · 달 1% [주
+ 말 캠핑 추천]
+LOCATION:Fremont Peak State Park\, 10700 San Juan Canyon Rd\, San Juan B
+ autista\, CA 95045
+DESCRIPTION:[주말 캠핑 추천] 북가주 은하수 코어 최적 촬
+ 영 시간 (310분)\n• 시간: 2027-07-02(금) 22:20 ~ 03:20 (PDT)\n
+ • 은하수 모양/기울기: 아치/사선→가파른 사선 (지
+ 평선 대비 40° → 62°)\n• 코어 방위각(각도): 남남동 1
+ 50° → 정점 남 180° → 종료 남서 228°\n• 코어 고도: 1
+ 9° → 최고 24° (00:10) → 10°\n• 달 밝기(자정): 1.1% | 
+ ※ 촬영 시간 동안 달이 지평선 아래(월몰/신월)라 매
+ 우 어둡습니다.\n• 기준 위치: Fremont Peak SP (36.76°N\, 12
+ 1.50°W) — 산호세·베이 에어리어 남부 동일
+BEGIN:VALARM
+TRIGGER:-PT6H
+ACTION:DISPLAY
+DESCRIPTION:오늘 밤 은하수 촬영! 날씨·구름 예보를 확인
+ 하세요.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norcal-milkyway-2027-15@williamhan
+DTSTAMP:20261227T165059Z
+DTSTART;TZID=America/Los_Angeles:20270703T222000
+DTEND;TZID=America/Los_Angeles:20270704T031000
+SUMMARY:🌌 은하수 (아치/사선→가파른 사선) · 달 0% [신
+ 월 주말]
+LOCATION:Fremont Peak State Park\, 10700 San Juan Canyon Rd\, San Juan B
+ autista\, CA 95045
+DESCRIPTION:[신월 주말] 북가주 은하수 코어 최적 촬영 시
+ 간 (300분)\n• 시간: 2027-07-03(토) 22:20 ~ 03:10 (PDT)\n• 은
+ 하수 모양/기울기: 아치/사선→가파른 사선 (지평선 
+ 대비 41° → 63°)\n• 코어 방위각(각도): 남남동 151° 
+ → 정점 남 181° → 종료 남서 226°\n• 코어 고도: 20° 
+ → 최고 24° (00:10) → 11°\n• 달 밝기(자정): 0.1% | ※ 
+ 촬영 시간 동안 달이 지평선 아래(월몰/신월)라 매우 
+ 어둡습니다.\n• 기준 위치: Fremont Peak SP (36.76°N\, 121.50
+ °W) — 산호세·베이 에어리어 남부 동일
+BEGIN:VALARM
+TRIGGER:-PT6H
+ACTION:DISPLAY
+DESCRIPTION:오늘 밤 은하수 촬영! 날씨·구름 예보를 확인
+ 하세요.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norcal-milkyway-2027-16@williamhan
+DTSTAMP:20261227T165059Z
+DTSTART;TZID=America/Los_Angeles:20270801T220000
+DTEND;TZID=America/Los_Angeles:20270802T012000
+SUMMARY:🌌 은하수 (가파른 사선) · 달 0% [이달의 베스트
+ ]
+LOCATION:Fremont Peak State Park\, 10700 San Juan Canyon Rd\, San Juan B
+ autista\, CA 95045
+DESCRIPTION:[이달의 베스트] 북가주 은하수 코어 최적 촬
+ 영 시간 (210분)\n• 시간: 2027-08-01(일) 22:00 ~ 01:20 (PDT)\n
+ • 은하수 모양/기울기: 가파른 사선 (지평선 대비 60°
+  → 62°)\n• 코어 방위각(각도): 남 177° → 정점 남 180
+ ° → 종료 남서 227°\n• 코어 고도: 24° → 최고 24° (22
+ :10) → 11°\n• 달 밝기(자정): 0.0% | ※ 촬영 시간 동안 
+ 달이 지평선 아래(월몰/신월)라 매우 어둡습니다.\n• 
+ 기준 위치: Fremont Peak SP (36.76°N\, 121.50°W) — 산호세·
+ 베이 에어리어 남부 동일
+BEGIN:VALARM
+TRIGGER:-PT6H
+ACTION:DISPLAY
+DESCRIPTION:오늘 밤 은하수 촬영! 날씨·구름 예보를 확인
+ 하세요.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norcal-milkyway-2027-17@williamhan
+DTSTAMP:20261227T165059Z
+DTSTART;TZID=America/Los_Angeles:20270827T212000
+DTEND;TZID=America/Los_Angeles:20270827T234000
+SUMMARY:🌌 은하수 (수직) · 달 17% [주말 캠핑 추천]
+LOCATION:Fremont Peak State Park\, 10700 San Juan Canyon Rd\, San Juan B
+ autista\, CA 95045
+DESCRIPTION:[주말 캠핑 추천] 북가주 은하수 코어 최적 촬
+ 영 시간 (150분)\n• 시간: 2027-08-27(금) 21:20 ~ 23:40 (PDT)\n
+ • 은하수 모양/기울기: 수직 (지평선 대비 72° → 72°)
+ \n• 코어 방위각(각도): 남남서 195° → 정점 남남서 19
+ 5° → 종료 남서 228°\n• 코어 고도: 23° → 최고 23° (2
+ 1:20) → 10°\n• 달 밝기(자정): 16.7% | ※ 촬영 시간 동
+ 안 달이 지평선 아래(월몰/신월)라 매우 어둡습니다.\n
+ • 기준 위치: Fremont Peak SP (36.76°N\, 121.50°W) — 산호세
+ ·베이 에어리어 남부 동일
+BEGIN:VALARM
+TRIGGER:-PT6H
+ACTION:DISPLAY
+DESCRIPTION:오늘 밤 은하수 촬영! 날씨·구름 예보를 확인
+ 하세요.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norcal-milkyway-2027-18@williamhan
+DTSTAMP:20261227T165059Z
+DTSTART;TZID=America/Los_Angeles:20270901T211000
+DTEND;TZID=America/Los_Angeles:20270901T232000
+SUMMARY:🌌 은하수 (수직) · 달 4% [이달의 베스트]
+LOCATION:Fremont Peak State Park\, 10700 San Juan Canyon Rd\, San Juan B
+ autista\, CA 95045
+DESCRIPTION:[이달의 베스트] 북가주 은하수 코어 최적 촬
+ 영 시간 (140분)\n• 시간: 2027-09-01(수) 21:10 ~ 23:20 (PDT)\n
+ • 은하수 모양/기울기: 수직 (지평선 대비 73° → 73°)
+ \n• 코어 방위각(각도): 남남서 198° → 정점 남남서 19
+ 8° → 종료 남서 228°\n• 코어 고도: 23° → 최고 23° (2
+ 1:10) → 10°\n• 달 밝기(자정): 3.6% | ※ 촬영 시간 동안
+  달이 지평선 아래(월몰/신월)라 매우 어둡습니다.\n•
+  기준 위치: Fremont Peak SP (36.76°N\, 121.50°W) — 산호세·
+ 베이 에어리어 남부 동일
+BEGIN:VALARM
+TRIGGER:-PT6H
+ACTION:DISPLAY
+DESCRIPTION:오늘 밤 은하수 촬영! 날씨·구름 예보를 확인
+ 하세요.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norcal-milkyway-2027-19@williamhan
+DTSTAMP:20261227T165059Z
+DTSTART;TZID=America/Los_Angeles:20270903T212000
+DTEND;TZID=America/Los_Angeles:20270903T231000
+SUMMARY:🌌 은하수 (수직) · 달 17% [주말 캠핑 추천]
+LOCATION:Fremont Peak State Park\, 10700 San Juan Canyon Rd\, San Juan B
+ autista\, CA 95045
+DESCRIPTION:[주말 캠핑 추천] 북가주 은하수 코어 최적 촬
+ 영 시간 (120분)\n• 시간: 2027-09-03(금) 21:20 ~ 23:10 (PDT)\n
+ • 은하수 모양/기울기: 수직 (지평선 대비 77° → 77°)
+ \n• 코어 방위각(각도): 남남서 203° → 정점 남남서 20
+ 3° → 종료 남서 227°\n• 코어 고도: 22° → 최고 22° (2
+ 1:20) → 11°\n• 달 밝기(자정): 16.7% | ※ 촬영 시간 동
+ 안 달이 지평선 아래(월몰/신월)라 매우 어둡습니다.\n
+ • 기준 위치: Fremont Peak SP (36.76°N\, 121.50°W) — 산호세
+ ·베이 에어리어 남부 동일
+BEGIN:VALARM
+TRIGGER:-PT6H
+ACTION:DISPLAY
+DESCRIPTION:오늘 밤 은하수 촬영! 날씨·구름 예보를 확인
+ 하세요.
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:norcal-milkyway-2027-20@williamhan
+DTSTAMP:20261227T165059Z
+DTSTART;TZID=America/Los_Angeles:20271001T202000
+DTEND;TZID=America/Los_Angeles:20271001T212000
+SUMMARY:🌌 은하수 (수직) · 달 6% [이달의 베스트·주말]
+LOCATION:Fremont Peak State Park\, 10700 San Juan Canyon Rd\, San Juan B
+ autista\, CA 95045
+DESCRIPTION:[이달의 베스트·주말] 북가주 은하수 코어 최
+ 적 촬영 시간 (70분)\n• 시간: 2027-10-01(금) 20:20 ~ 21:20 (P
+ DT)\n• 은하수 모양/기울기: 수직 (지평선 대비 86° → 
+ 86°)\n• 코어 방위각(각도): 남서 215° → 정점 남서 215
+ ° → 종료 남서 227°\n• 코어 고도: 18° → 최고 18° (20
+ :20) → 11°\n• 달 밝기(자정): 6.4% | ※ 촬영 시간 동안 
+ 달이 지평선 아래(월몰/신월)라 매우 어둡습니다.\n• 
+ 기준 위치: Fremont Peak SP (36.76°N\, 121.50°W) — 산호세·
+ 베이 에어리어 남부 동일
+BEGIN:VALARM
+TRIGGER:-PT6H
+ACTION:DISPLAY
+DESCRIPTION:오늘 밤 은하수 촬영! 날씨·구름 예보를 확인
+ 하세요.
+END:VALARM
+END:VEVENT
+END:VCALENDAR

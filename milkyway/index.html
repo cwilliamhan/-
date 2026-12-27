@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>북가주 2027 은하수 달력</title>
+  <style>
+    :root {
+      --bg: #070b14;
+      --bg-card: #101727;
+      --bg-card-2: #151e33;
+      --border: rgba(148, 163, 184, 0.16);
+      --text: #eef2ff;
+      --muted: #9aa7c2;
+      --accent: #7dd3fc;
+      --accent-2: #a78bfa;
+      --gold: #fbbf24;
+      --ok: #34d399;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", sans-serif;
+      background: radial-gradient(circle at 20% 0%, #17213d 0%, #070b14 55%);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+      padding-bottom: 56px;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; padding: 24px 16px; }
+    header {
+      background: linear-gradient(145deg, rgba(24, 34, 62, 0.92), rgba(11, 16, 30, 0.96));
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px 20px;
+      margin-bottom: 18px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+    .eyebrow {
+      font-size: 12px;
+      letter-spacing: 0.08em;
+      color: var(--accent);
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    h1 { font-size: 26px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 8px; }
+    .sub { font-size: 14px; color: var(--muted); }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 7px;
+      padding: 12px 16px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: transform 0.12s ease, opacity 0.12s ease;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-primary {
+      background: linear-gradient(135deg, #38bdf8, #818cf8);
+      color: #06101f;
+    }
+    .btn-secondary {
+      background: rgba(255, 255, 255, 0.06);
+      color: var(--text);
+      border-color: var(--border);
+    }
+    .guide {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+    @media (max-width: 600px) {
+      .guide { grid-template-columns: 1fr; }
+    }
+    .guide-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-size: 13px;
+    }
+    .guide-card b { display: block; color: var(--accent); margin-bottom: 2px; font-size: 13px; }
+    .guide-card span { color: var(--muted); }
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .chip {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      padding: 8px 13px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .chip.active {
+      background: rgba(125, 211, 252, 0.18);
+      border-color: rgba(125, 211, 252, 0.55);
+      color: var(--text);
+    }
+    .list { display: flex; flex-direction: column; gap: 12px; }
+    .card {
+      background: linear-gradient(180deg, var(--bg-card), var(--bg-card-2));
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      display: grid;
+      grid-template-columns: 82px 1fr;
+      gap: 14px;
+      align-items: center;
+    }
+    @media (max-width: 480px) {
+      .card { grid-template-columns: 68px 1fr; gap: 11px; padding: 14px; }
+    }
+    .tilt-box {
+      background: #080d19;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 8px 4px 6px;
+      text-align: center;
+    }
+    .tilt-deg { font-size: 11px; color: var(--accent); font-weight: 700; margin-top: 2px; }
+    .row-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 4px;
+    }
+    .date { font-size: 17px; font-weight: 800; letter-spacing: -0.01em; }
+    .badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: rgba(167, 139, 250, 0.18);
+      color: #ddd6fe;
+      border: 1px solid rgba(167, 139, 250, 0.32);
+    }
+    .badge.best {
+      background: rgba(251, 191, 36, 0.18);
+      color: #fde68a;
+      border-color: rgba(251, 191, 36, 0.45);
+    }
+    .time { font-size: 14px; color: var(--accent); font-weight: 700; margin-bottom: 8px; }
+    .meta {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 4px 12px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .meta strong { color: var(--text); font-weight: 600; }
+    @media (max-width: 480px) {
+      .meta { grid-template-columns: 1fr; }
+    }
+    .note {
+      grid-column: 1 / -1;
+      font-size: 12px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding-top: 8px;
+      margin-top: 2px;
+    }
+    footer {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 28px;
+      line-height: 1.7;
+    }
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #0f172a;
+      color: var(--ok);
+      border: 1px solid rgba(52, 211, 153, 0.45);
+      padding: 10px 16px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 700;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
+    }
+    .toast.show { opacity: 1; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="eyebrow">NORTHERN CALIFORNIA · 36.76°N, 121.50°W</div>
+      <h1>🌌 북가주 2027 은하수 달력</h1>
+      <p class="sub">
+        산호세·프리몬트 피크 기준, 2027년 1년 중 은하수 코어 촬영에 가장 좋은 20개 밤을 정리했어요.
+        아이폰·안드로이드·구글 캘린더에 한 번에 추가하고 지인에게 링크로 공유하세요.
+      </p>
+      <div class="actions">
+        <a class="btn btn-primary" href="./norcal-2027-milky-way.ics" download="norcal-2027-milky-way.ics">
+          📅 휴대폰 캘린더에 추가 (.ics)
+        </a>
+        <button class="btn btn-secondary" id="copyLinkBtn" type="button">
+          🔗 공유 링크 복사
+        </button>
+      </div>
+    </header>
+
+    <section class="guide">
+      <div class="guide-card">
+        <b>2~4월 · 낮은 아치 (17°~54°)</b>
+        <span>새벽 남동 하늘(126°~168°). 파노라마 아치 구도에 최적</span>
+      </div>
+      <div class="guide-card">
+        <b>5~7월 · 아치→사선 ★베스트</b>
+        <span>6/4~5·7/2~3 신월 주말 5시간+ 암흑, 달 0.1~3%</span>
+      </div>
+      <div class="guide-card">
+        <b>8말~10월 · 수직 (72°~86°)</b>
+        <span>초저녁 남남서~남서(195°~215°). 10/1 완전 수직 86°</span>
+      </div>
+    </section>
+
+    <nav class="filters" id="filters">
+      <button class="chip active" data-f="all">전체 (20)</button>
+      <button class="chip" data-f="weekend">주말·신월</button>
+      <button class="chip" data-f="arch">아치 (2~5월)</button>
+      <button class="chip" data-f="diag">사선 (6~8월)</button>
+      <button class="chip" data-f="vert">수직 (8말~10월)</button>
+    </nav>
+
+    <main class="list" id="list">
+      <p style="color:var(--muted); text-align:center; padding:32px 0;">은하수 데이터를 불러오는 중…</p>
+    </main>
+
+    <footer>
+      기준 위치: Fremont Peak State Park (36.7572°N, 121.5033°W) · 현지 시각(PST/PDT) 자동 반영<br />
+      실제 출사 전에는 구름·산불 연기 예보를 꼭 다시 확인하세요.
+    </footer>
+  </div>
+
+  <div class="toast" id="toast">링크를 복사했어요! 카톡·문자에 붙여넣기 하세요.</div>
+
+  <script>
+    const KOR_WD = ["일", "월", "화", "수", "목", "금", "토"];
+
+    function pad(n) { return String(n).padStart(2, "0"); }
+
+    function parseLocal(iso) {
+      // iso like 2027-06-04T22:50:00-07:00
+      const m = iso.match(/^(\d{4})-(\d{2})-(\d{2})T(\d{2}):(\d{2})/);
+      const y = Number(m[1]), mo = Number(m[2]), d = Number(m[3]), hh = Number(m[4]), mm = Number(m[5]);
+      const dt = new Date(y, mo - 1, d, hh, mm);
+      const tz = iso.endsWith("-07:00") ? "PDT" : "PST";
+      return { y, mo, d, hh, mm, wd: KOR_WD[dt.getDay()], tz };
+    }
+
+    function tiltSvg(deg) {
+      // Draw horizon + tilted Milky Way band line
+      const rad = (deg * Math.PI) / 180;
+      const cx = 36, cy = 40, r = 24;
+      const x1 = cx - Math.cos(rad) * r;
+      const y1 = cy + Math.sin(rad) * r * 0.25;
+      const x2 = cx + Math.cos(rad) * r;
+      const y2 = cy - Math.sin(rad) * r;
+      return `
+        <svg width="72" height="50" viewBox="0 0 72 50" aria-hidden="true">
+          <line x1="6" y1="42" x2="66" y2="42" stroke="rgba(148,163,184,0.45)" stroke-width="1.5" stroke-dasharray="3 2"/>
+          <line x1="${x1.toFixed(1)}" y1="${y1.toFixed(1)}" x2="${x2.toFixed(1)}" y2="${y2.toFixed(1)}"
+                stroke="url(#mwg)" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="${cx}" cy="${cy - Math.sin(rad)*6}" r="2.2" fill="#fde68a"/>
+          <defs>
+            <linearGradient id="mwg" x1="0" y1="1" x2="1" y2="0">
+              <stop offset="0%" stop-color="#38bdf8"/>
+              <stop offset="55%" stop-color="#c4b5fd"/>
+              <stop offset="100%" stop-color="#f8fafc"/>
+            </linearGradient>
+          </defs>
+        </svg>`;
+    }
+
+    let ALL = [];
+
+    function render(filter) {
+      const list = document.getElementById("list");
+      const items = ALL.filter((ev) => {
+        const s = parseLocal(ev.win_start);
+        if (filter === "weekend") return ev.tag.includes("주말") || ev.tag.includes("신월");
+        if (filter === "arch") return s.mo <= 5;
+        if (filter === "diag") return s.mo >= 6 && s.mo <= 8 && ev.tilt_peak < 70;
+        if (filter === "vert") return ev.tilt_peak >= 70;
+        return true;
+      });
+
+      list.innerHTML = items.map((ev) => {
+        const ws = parseLocal(ev.win_start);
+        const we = parseLocal(ev.win_end);
+        const pk = parseLocal(ev.peak_time);
+        const shape = ev.shape_start === ev.shape_peak ? ev.shape_start : `${ev.shape_start} → ${ev.shape_peak}`;
+        const isStar = (ws.mo === 6 || ws.mo === 7) && ev.moon_illum_mid <= 5 && ev.tag.includes("주말");
+        const moonMsg = ev.moon_vis_max > 0
+          ? `촬영 중 달 밝기 최대 ${ev.moon_vis_max}%`
+          : "촬영 시간 중 달 지평선 아래 (매우 어두움)";
+        const special = ws.mo === 2
+          ? " · 2월은 코어가 낮아 박명 직전 낮은 아치 촬영용"
+          : "";
+        return `
+          <article class="card">
+            <div class="tilt-box">
+              ${tiltSvg(ev.tilt_peak)}
+              <div class="tilt-deg">${ev.tilt_start}°→${ev.tilt_peak}°</div>
+            </div>
+            <div>
+              <div class="row-top">
+                <span class="date">${ws.mo}/${ws.d}(${ws.wd})</span>
+                <span class="badge ${isStar ? "best" : ""}">${isStar ? "★ " : ""}${ev.tag}</span>
+              </div>
+              <div class="time">
+                ${pad(ws.hh)}:${pad(ws.mm)} ~ ${pad(we.hh)}:${pad(we.mm)} (${ws.tz}) · ${ev.dur_min}분
+              </div>
+              <div class="meta">
+                <div>모양: <strong>${shape}</strong></div>
+                <div>자정 달: <strong>${ev.moon_illum_mid}%</strong></div>
+                <div>방위각: <strong>${ev.dir_start} ${ev.gc_start_az}° → ${ev.dir_peak} ${ev.gc_peak_az}°</strong></div>
+                <div>최고 고도: <strong>${ev.gc_peak_alt}° (${pad(pk.hh)}:${pad(pk.mm)})</strong></div>
+              </div>
+            </div>
+            <div class="note">${moonMsg}${special}</div>
+          </article>`;
+      }).join("");
+    }
+
+    document.getElementById("filters").addEventListener("click", (e) => {
+      const btn = e.target.closest(".chip");
+      if (!btn) return;
+      document.querySelectorAll(".chip").forEach((c) => c.classList.remove("active"));
+      btn.classList.add("active");
+      render(btn.dataset.f);
+    });
+
+    document.getElementById("copyLinkBtn").addEventListener("click", async () => {
+      const url = window.location.href;
+      try {
+        await navigator.clipboard.writeText(url);
+      } catch {
+        const ta = document.createElement("textarea");
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        ta.remove();
+      }
+      const toast = document.getElementById("toast");
+      toast.classList.add("show");
+      setTimeout(() => toast.classList.remove("show"), 2200);
+    });
+
+    fetch("./data.json")
+      .then((r) => r.json())
+      .then((data) => { ALL = data; render("all"); })
+      .catch(() => {
+        document.getElementById("list").innerHTML =
+          '<p style="color:#fca5a5; text-align:center;">데이터를 불러오지 못했습니다. 새로고침해 주세요.</p>';
+      });
+  </script>
+</body>
+</html>
