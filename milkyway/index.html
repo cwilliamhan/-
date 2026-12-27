@@ -42,8 +42,8 @@
       font-weight: 700;
       margin-bottom: 6px;
     }
-    h1 { font-size: 26px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 8px; }
-    .sub { font-size: 14px; color: var(--muted); }
+    h1 { font-size: 24px; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 8px; word-break: keep-all; }
+    .sub { font-size: 14px; color: var(--muted); word-break: keep-all; }
     .companion-note {
       margin-top: 12px;
       display: inline-flex;
@@ -184,11 +184,30 @@
     }
     .note {
       grid-column: 1 / -1;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
       font-size: 12px;
       color: var(--muted);
       border-top: 1px solid var(--border);
       padding-top: 8px;
       margin-top: 2px;
+    }
+    .gcal-one {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 5px 10px;
+      border-radius: 8px;
+      background: rgba(125, 211, 252, 0.14);
+      border: 1px solid rgba(125, 211, 252, 0.35);
+      color: #e0f2fe;
+      font-size: 12px;
+      font-weight: 700;
+      text-decoration: none;
+      white-space: nowrap;
     }
     footer {
       text-align: center;
@@ -227,8 +246,11 @@
       </p>
       <div class="companion-note">📷 촬영 동행은 William 에게 문의하세요.</div>
       <div class="actions">
-        <a class="btn btn-primary" href="./norcal-2027-milky-way.ics" download="norcal-2027-milky-way.ics">
-          📅 휴대폰 캘린더에 추가 (.ics)
+        <a class="btn btn-primary" href="https://calendar.google.com/calendar/r?cid=webcal://cwilliamhan.github.io/-/milkyway/norcal-2027-milky-way.ics" target="_blank" rel="noopener">
+          📅 구글 캘린더에 20개 구독
+        </a>
+        <a class="btn btn-secondary" href="./norcal-2027-milky-way.ics" download="norcal-2027-milky-way.ics">
+          ⬇️ .ics 파일 받기
         </a>
         <button class="btn btn-secondary" id="copyLinkBtn" type="button">
           🔗 공유 링크 복사
@@ -335,6 +357,18 @@
         const special = ws.mo === 2
           ? " · 2월은 코어가 낮아 박명 직전 낮은 아치 촬영용"
           : "";
+        const fmtGcalUtc = (iso) => new Date(iso).toISOString().replace(/[-:]/g, "").replace(/\.\d{3}Z$/, "Z");
+        const gcalTitle = `🌌 은하수 (${shape}) · 달 ${Math.round(ev.moon_illum_mid)}% [${ev.tag}]`;
+        const gcalDetails = [
+          `[${ev.tag}] 북가주 은하수 코어 최적 촬영 시간 (${ev.dur_min}분)`,
+          `• 시간: ${ws.y}-${pad(ws.mo)}-${pad(ws.d)}(${ws.wd}) ${pad(ws.hh)}:${pad(ws.mm)} ~ ${pad(we.hh)}:${pad(we.mm)} (${ws.tz})`,
+          `• 은하수 모양/기울기: ${shape} (${ev.tilt_start}° → ${ev.tilt_peak}°)`,
+          `• 코어 방위각: ${ev.dir_start} ${ev.gc_start_az}° → 정점 ${ev.dir_peak} ${ev.gc_peak_az}° → 종료 ${ev.dir_end} ${ev.gc_end_az}°`,
+          `• 코어 고도: ${ev.gc_start_alt}° → 최고 ${ev.gc_peak_alt}° (${pad(pk.hh)}:${pad(pk.mm)})`,
+          `• 자정 달 밝기: ${ev.moon_illum_mid}% | ${moonMsg}`,
+          `• 촬영 동행은 William 에게 문의하세요.`,
+        ].join("\n");
+        const gcalUrl = `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${encodeURIComponent(gcalTitle)}&dates=${fmtGcalUtc(ev.win_start)}/${fmtGcalUtc(ev.win_end)}&details=${encodeURIComponent(gcalDetails)}&location=${encodeURIComponent("Fremont Peak State Park, 10700 San Juan Canyon Rd, San Juan Bautista, CA 95045")}`;
         return `
           <article class="card">
             <div class="tilt-box">
@@ -356,7 +390,10 @@
                 <div>최고 고도: <strong>${ev.gc_peak_alt}° (${pad(pk.hh)}:${pad(pk.mm)})</strong></div>
               </div>
             </div>
-            <div class="note">${moonMsg}${special}</div>
+            <div class="note">
+              <span>${moonMsg}${special}</span>
+              <a class="gcal-one" href="${gcalUrl}" target="_blank" rel="noopener">+ 구글 캘린더</a>
+            </div>
           </article>`;
       }).join("");
     }
